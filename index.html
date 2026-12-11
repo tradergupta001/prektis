@@ -1,0 +1,1110 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a2457">
+<title>NK Properties | Tonk, Uniara, Aligarh Plots & Makaan</title>
+<meta name="description" content="NK Properties - Buy, Sell, Rent, Invest. Plot, makaan, dukaan aur krishi bhoomi.">
+<style>
+:root{--navy:#071a3d;--navy2:#0a2457;--blue:#1457d6;--yellow:#ffd21f;--green:#12a33a;--card:#fff;--ink:#0d1b3a;--mut:#6b7794}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans Devanagari",sans-serif;background:#030d24;color:#fff;min-height:100vh}
+.app{max-width:600px;margin:0 auto;min-height:100vh;background:linear-gradient(180deg,var(--navy2),var(--navy) 60%,#051233);position:relative;padding-bottom:30px;overflow:hidden}
+button{font:inherit;cursor:pointer;border:0}
+a{color:inherit;text-decoration:none}
+.hide{display:none!important}
+/* header */
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 8px;position:relative;z-index:3}
+.logo{display:flex;align-items:center;gap:8px;min-width:0}
+.logo .mark{position:relative;display:block;padding-top:15px;flex:none}
+.logo .mark svg{position:absolute;left:-6px;top:0;width:calc(100% + 12px);height:22px}
+.logo .nk{display:block;font-size:44px;font-weight:900;line-height:1;letter-spacing:-2px}
+.logo .tx{line-height:1.05}
+.logo .tx b{display:block;color:var(--yellow);font-size:25px;font-weight:900;letter-spacing:.5px}
+.logo .tx i{font-size:10.5px;font-style:italic;opacity:.9}
+.hr{display:flex;align-items:center;gap:10px}
+.pill{border:1.5px solid #3b82f6;border-radius:30px;padding:8px 14px;font-weight:600;font-size:15px;display:flex;align-items:center;gap:7px;background:rgba(20,87,214,.15);color:#fff}
+.burger{background:none;color:#fff;width:40px;height:40px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.burger span{height:4px;background:#fff;border-radius:3px;display:block}
+.menu{position:absolute;top:70px;right:12px;background:#fff;color:var(--ink);border-radius:14px;padding:6px;z-index:20;min-width:210px;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.menu a{display:block;padding:12px 14px;border-radius:10px;font-weight:600}
+.menu a:hover{background:#eef3ff}
+/* hero */
+.hero{position:relative;padding:18px 16px 22px;min-height:250px}
+.hero h1{font-size:clamp(28px,8.4vw,44px);line-height:1.12;font-weight:800;position:relative;z-index:2;max-width:62%}
+.hero h1 em{color:var(--yellow);font-style:normal;display:block;white-space:nowrap}
+.hero p.hsub{position:relative;z-index:2;margin-top:12px;font-size:clamp(14px,4.2vw,20px);font-weight:600;color:#fff;line-height:1.4;max-width:70%}
+.hero .art{position:absolute;right:0;top:0;width:66%;height:100%;z-index:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 38%),linear-gradient(180deg,transparent,#000 10%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 38%),linear-gradient(180deg,transparent,#000 10%,#000 88%,transparent);mask-composite:intersect}
+.hero .art svg,.hero .art img{width:100%;height:100%;display:block}
+.hero .art img{object-fit:cover;object-position:60% center}
+.hero .swoosh{position:absolute;left:16px;bottom:8px;width:300px;height:3px;background:linear-gradient(90deg,var(--yellow),transparent);border-radius:3px;z-index:2}
+/* search card (compact) */
+.sc{margin:6px 14px 0;background:#fff;color:var(--ink);border-radius:20px;padding:12px 12px 12px;box-shadow:0 0 0 2px rgba(59,130,246,.35),0 8px 28px rgba(20,87,214,.35);position:relative;z-index:3}
+.sc h2{font-size:18px;display:flex;align-items:center;gap:8px;margin-bottom:9px;color:#10275a}
+.sc h2 svg{width:30px;height:26px}
+.tabs{display:flex;gap:7px}
+.tabs button{flex:1;padding:9px 6px;border-radius:24px;background:#e8edf6;color:#10275a;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px}
+.tabs button svg{width:18px;height:17px}
+.tabs button.on{background:var(--blue);color:#fff}
+.sel{margin-top:9px;border:1.5px solid #d3dbe9;border-radius:24px;padding:0 12px;display:flex;align-items:center;gap:8px;background:#fff}
+.sel svg:first-child{width:18px;height:21px}
+.sel svg:last-child{width:14px;height:9px}
+.sel select{flex:1;border:0;outline:0;background:transparent;padding:10px 0;font-size:15px;color:#444;font-family:inherit;appearance:none;-webkit-appearance:none}
+.btn-search{margin-top:9px;width:100%;padding:11px;border-radius:24px;background:linear-gradient(180deg,#1b64e8,#0d46b4);color:#fff;font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 4px 12px rgba(20,87,214,.45)}
+.btn-search svg{width:20px;height:20px}
+/* categories */
+.sec-h{display:flex;align-items:center;justify-content:space-between;padding:26px 14px 12px}
+.sec-h h3{font-size:clamp(20px,5.6vw,27px);font-weight:800;border-left:6px solid var(--yellow);padding-left:12px;line-height:1.1}
+.va{border:1.5px solid #3b82f6;background:transparent;color:#fff;border-radius:30px;padding:9px 16px;font-weight:600;font-size:16px}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 14px}
+.cat{height:100px;border-radius:20px;overflow:hidden;position:relative;border:2px solid #1f4fa8;cursor:pointer;background:#123}
+.cat svg.bg,.cat img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(3,13,40,.92))}
+.cat .lb{position:absolute;left:10px;right:10px;bottom:8px;z-index:2;display:flex;align-items:center;gap:8px;font-weight:700;font-size:clamp(13px,3.8vw,17px)}
+.cat .lb>span:nth-child(2){min-width:0;line-height:1.15}
+.cat .lb .ic{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.95);color:#10275a;display:grid;place-items:center;flex:none}
+.cat .lb .go{margin-left:auto;width:32px;height:32px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:17px;flex:none}
+/* trust */
+.trust{margin:16px 10px 0;background:#fff;color:#10275a;border-radius:22px;display:grid;grid-template-columns:repeat(4,1fr);padding:12px 4px;box-shadow:0 0 0 2px rgba(59,130,246,.3)}
+.trust div{text-align:center;font-weight:700;font-size:15px;line-height:1.15;padding:2px 4px;border-right:1.5px solid #d3dbe9;cursor:pointer}
+.trust div:last-child{border:0}
+.trust small{display:block;font-weight:500;font-size:12.5px;color:#41507a}
+.trust svg{width:38px;height:38px;display:block;margin:0 auto 4px}
+/* bottom bar */
+.bar{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:600px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:12px;z-index:30;background:linear-gradient(180deg,transparent,rgba(3,13,36,.9) 40%)}
+.call{flex:0 1 270px;min-width:0;background:linear-gradient(180deg,#14b53f,#0a8a2c);border-radius:40px;display:flex;align-items:center;justify-content:center;gap:9px;padding:6px 14px;box-shadow:0 0 0 2px #3ddc66 inset}
+.call svg{width:clamp(24px,6vw,32px);height:clamp(24px,6vw,32px);flex:none}
+.call small{display:block;font-size:clamp(10px,3vw,13px);font-weight:600;line-height:1}
+.call b{white-space:nowrap;font-size:clamp(14px,4vw,21px);font-weight:800;letter-spacing:.5px;line-height:1.1}
+/* register button (top right) */
+.reg{flex:none;background:linear-gradient(180deg,#ffdc3a,#f1b800);color:#10275a;border-radius:30px;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 13px;white-space:nowrap;line-height:1.1}
+.reg svg{width:18px;height:18px;flex:none}
+/* inner pages */
+.page{padding:6px 14px 20px}
+.back{background:rgba(255,255,255,.12);color:#fff;border-radius:30px;padding:9px 16px;font-weight:600;margin:6px 0 12px}
+.page h2{font-size:26px;margin-bottom:6px}
+.page .sub{color:#b9c6e6;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+.pc{background:#fff;color:var(--ink);border-radius:20px;overflow:hidden;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.pc .im{height:170px;background:#cde;position:relative}
+.pc .im img,.pc .im svg{width:100%;height:100%;object-fit:cover;display:block}
+.tag{position:absolute;left:10px;top:10px;background:var(--blue);color:#fff;border-radius:20px;font-size:13px;font-weight:700;padding:4px 12px}
+.tag.rent{background:#f59e0b}
+.pc .bd{padding:12px 14px 14px}
+.pc h4{font-size:18px}
+.pc .pr{color:var(--blue);font-weight:800;font-size:20px;margin:4px 0}
+.pc .mt{color:var(--mut);font-size:14px}
+.empty{background:rgba(255,255,255,.08);border-radius:18px;padding:30px 16px;text-align:center;color:#c8d4f0}
+.chips{margin-bottom:6px}
+.chipgrp{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.chips button{background:rgba(255,255,255,.12);color:#fff;border-radius:20px;padding:8px 14px;font-weight:600;font-size:14px}
+.chips button.on{background:var(--yellow);color:#10275a}
+/* forms */
+.fm{background:#fff;color:var(--ink);border-radius:20px;padding:16px}
+.fm label{display:block;font-size:13.5px;font-weight:700;margin:12px 0 5px;color:#33436e}
+.fm input,.fm select,.fm textarea{width:100%;border:1.5px solid #d3dbe9;border-radius:12px;padding:12px 13px;font-size:16px;font-family:inherit;outline:none;background:#fff;color:var(--ink)}
+.fm input:focus,.fm select:focus,.fm textarea:focus{border-color:var(--blue)}
+.fm textarea{min-height:80px;resize:vertical}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pbtn{margin-top:16px;width:100%;padding:15px;border-radius:30px;background:var(--blue);color:#fff;font-weight:800;font-size:18px}
+.pbtn.g{background:var(--green)}.pbtn.r{background:#d92d3a}.pbtn.y{background:var(--yellow);color:#10275a}
+.photos{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.photos .ph{width:84px;height:84px;border-radius:12px;overflow:hidden;position:relative;background:#eef}
+.photos .ph img{width:100%;height:100%;object-fit:cover}
+.photos .ph b{position:absolute;right:3px;top:3px;background:#d92d3a;color:#fff;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:13px;cursor:pointer}
+.addph{width:84px;height:84px;border:2px dashed #9db3e0;border-radius:12px;display:grid;place-items:center;color:#4a62a8;font-size:12px;text-align:center;cursor:pointer;font-weight:700}
+.note{font-size:12.5px;color:var(--mut);margin-top:10px}
+/* modal */
+.mo{position:fixed;inset:0;background:rgba(2,8,24,.78);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.mo .bx{background:#fff;color:var(--ink);width:100%;max-width:600px;max-height:92vh;overflow:auto;border-radius:26px 26px 0 0;padding:18px 16px 24px;position:relative}
+.mo .x{position:absolute;right:12px;top:10px;background:#eef2fb;color:#10275a;width:36px;height:36px;border-radius:50%;font-size:20px;font-weight:700;z-index:2}
+.mo h3{font-size:22px;margin:0 40px 8px 0}
+.gal{display:flex;gap:8px;overflow:auto;margin:10px 0}
+.gal img,.gal svg{height:190px;min-width:78%;border-radius:14px;object-fit:cover}
+.row{display:flex;gap:8px;margin-top:10px}
+.row>*{flex:1}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:10px 0;font-size:15px}
+.kv span{color:var(--mut)}
+/* admin */
+.atabs{display:flex;gap:8px;overflow:auto;margin-bottom:12px;padding-bottom:4px}
+.atabs button{background:rgba(255,255,255,.12);color:#fff;border-radius:20px;padding:9px 14px;font-weight:700;font-size:14px;white-space:nowrap}
+.atabs button.on{background:var(--yellow);color:#10275a}
+.atabs b{background:#d92d3a;color:#fff;border-radius:10px;padding:0 7px;margin-left:5px;font-size:12px}
+.ar{background:#fff;color:var(--ink);border-radius:16px;padding:12px;margin-bottom:12px;display:flex;gap:12px}
+.ar .th{width:84px;height:84px;border-radius:12px;overflow:hidden;flex:none;background:#dde}
+.ar .th img,.ar .th svg{width:100%;height:100%;object-fit:cover}
+.ar .in{flex:1;min-width:0}
+.ar h4{font-size:16px}
+.ar .mt{font-size:13px;color:var(--mut);margin:2px 0}
+.st{display:inline-block;border-radius:10px;padding:2px 9px;font-size:12px;font-weight:800}
+.st.pending{background:#fff1c9;color:#8a5b00}.st.approved{background:#d4f5de;color:#0c6b2a}.st.rejected{background:#fde0e2;color:#a0212d}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.acts button{border-radius:10px;padding:7px 11px;font-size:13px;font-weight:700;background:#eef2fb;color:#10275a}
+.acts .ok{background:#d4f5de;color:#0c6b2a}.acts .no{background:#fde0e2;color:#a0212d}
+.awarn{background:#fff1c9;color:#6b4300;border-radius:14px;padding:12px 14px;margin-bottom:12px;font-size:14px;line-height:1.45;font-weight:600}
+.awarn.ok{background:#d4f5de;color:#0c6b2a}
+.toast{position:fixed;left:50%;bottom:120px;transform:translateX(-50%);background:#10275a;color:#fff;padding:12px 20px;border-radius:30px;z-index:99;font-weight:600;box-shadow:0 6px 24px rgba(0,0,0,.5);max-width:90%;text-align:center}
+.sellgrid{display:grid;grid-template-columns:1fr;gap:16px}
+.sinfo{background:#12305a;border-radius:18px;padding:22px 20px;line-height:1.5}
+.sinfo h2{color:#ffe08a;font-size:23px;line-height:1.4;margin-bottom:12px}
+.sinfo p{font-size:15px;margin-bottom:14px}
+.sinfo ul{list-style:none;margin-bottom:14px}
+.sinfo li{font-weight:600;margin:10px 0;font-size:15px}
+.sinfo li::before{content:"✓ ";color:#ffd21f;font-weight:900}
+.sform label{font-size:12.5px;color:#1a2442;margin-top:14px}
+.sform .r2 label{margin-top:14px}
+.sform input,.sform select,.sform textarea{padding:11px 12px;font-size:15px;border-radius:8px;border:1px solid #cfd6e4}
+.sform textarea{min-height:76px}
+.photos.wide{display:block}
+.photos.wide .row2{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.addph.wide{width:100%;height:auto;display:flex;align-items:center;gap:8px;justify-content:flex-start;padding:11px 14px;background:#eaf1fb;border:1.5px dashed #1f3f73;border-radius:8px;color:#10275a;font-size:14px}
+.cnt{font-size:12.5px;color:#41507a;margin-top:6px}
+.sbtn{display:flex;align-items:center;justify-content:center;gap:10px;border-radius:10px;background:linear-gradient(180deg,#25d366,#0f9a46);font-size:17px}
+@media(min-width:800px){.sellgrid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}.sinfo{position:sticky;top:12px}}
+.chat{display:flex;flex-direction:column;gap:8px;height:48vh;min-height:240px;overflow:auto;padding:4px 2px;margin:10px 0}
+.msg{max-width:88%;padding:9px 13px;border-radius:16px;font-size:15px;line-height:1.4;white-space:pre-wrap}
+.msg.bot{background:#eef2fb;color:var(--ink);align-self:flex-start;border-bottom-left-radius:4px}
+.msg.me{background:var(--blue);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.mini{background:#fff;border:1.5px solid #d3dbe9;border-radius:12px;padding:8px 10px;margin-top:8px;cursor:pointer;color:var(--ink);white-space:normal}
+.mini b{display:block;font-size:14px}.mini em{font-style:normal;color:var(--blue);font-weight:800;font-size:14px}.mini span{font-size:12.5px;color:var(--mut)}
+.qchips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.qchips button{background:#eef2fb;color:#10275a;border-radius:16px;padding:6px 11px;font-size:13px;font-weight:700}
+.chatin{display:flex;gap:8px}
+.chatin input{flex:1;min-width:0;border:1.5px solid #d3dbe9;border-radius:24px;padding:11px 14px;font-size:16px;outline:none;color:var(--ink);font-family:inherit}
+.chatin button{background:var(--green);color:#fff;border-radius:24px;padding:0 18px;font-weight:800}
+.gtabs{display:flex;gap:8px;margin-bottom:12px}
+.gtabs button{flex:1;padding:11px;border-radius:24px;background:rgba(255,255,255,.12);color:#fff;font-weight:700}
+.gtabs button.on{background:var(--yellow);color:#10275a}
+.gstat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 12px}
+.gstat div{background:rgba(255,255,255,.1);border-radius:14px;padding:12px;text-align:center;font-size:13px}
+.gstat b{display:block;font-size:26px;color:var(--yellow)}
+.agtag{font-size:12.5px;color:#0c6b2a;font-weight:700}
+.sub2{padding:0 14px;color:#b9c6e6;margin:-4px 0 12px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;padding:0 14px}
+.areas button{background:rgba(255,255,255,.1);border:1.5px solid #3b82f6;color:#fff;border-radius:30px;padding:11px 18px;font-weight:700;font-size:16px}
+.areas button:active{background:var(--yellow);color:#10275a}
+.mapbox{margin:0 14px;background:#fff;color:var(--ink);border-radius:22px;padding:14px;box-shadow:0 0 0 2px rgba(59,130,246,.3)}
+.mapbox .sub2{color:#41507a;font-weight:700}
+.mapbox iframe{width:100%;height:240px;border:0;border-radius:14px;background:#dde}
+.cta{margin:22px 14px 0;background:linear-gradient(180deg,#0d3a8a,#0a2457);border:2px solid #1f4fa8;border-radius:22px;padding:20px 16px;text-align:center}
+.cta h3{font-size:24px;margin-bottom:6px}
+.cta p{color:#c8d4f0;margin-bottom:4px}
+.cta .pbtn{display:block;text-decoration:none}
+.ft{margin-top:26px;padding:22px 16px 10px;text-align:center;display:flex;flex-direction:column;gap:6px;color:#c8d4f0;font-size:14px;border-top:1px solid rgba(255,255,255,.12)}
+.ft b{color:var(--yellow);font-size:22px;letter-spacing:.5px}
+.ft small{opacity:.6;margin-top:6px}
+.langbar{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding:0 14px 6px;position:relative;z-index:3}
+.langbar span{font-size:15px;opacity:.85}
+.langbar button{background:rgba(255,255,255,.12);color:#fff;border-radius:16px;padding:5px 12px;font-weight:700;font-size:13px;border:1px solid transparent}
+.langbar button.on{background:var(--yellow);color:#10275a}
+.langbar button:hover{border-color:#fff}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+.call.wa{animation:waPulseCall 2s ease-out infinite}
+.pbtn.g.wa{animation:waPulse 2s ease-out infinite}
+.wa{position:relative;overflow:hidden;transition:transform .2s ease,filter .2s ease}
+.wa:hover{transform:translateY(-3px) scale(1.04);filter:brightness(1.12) saturate(1.1)}
+.wa:active{transform:scale(.97)}
+.wa::after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:waShine 3.2s ease-in-out infinite;pointer-events:none}
+.wa svg{animation:waShake 2.6s ease-in-out infinite;transform-origin:50% 60%}
+@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.65)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@keyframes waPulseCall{0%{box-shadow:0 0 0 2px #3ddc66 inset,0 0 0 0 rgba(37,211,102,.7)}70%{box-shadow:0 0 0 2px #3ddc66 inset,0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 2px #3ddc66 inset,0 0 0 0 rgba(37,211,102,0)}}
+@keyframes waShine{0%,55%{left:-70%}100%{left:130%}}
+@keyframes waShake{0%,55%,100%{transform:rotate(0) scale(1)}60%{transform:rotate(-14deg) scale(1.1)}66%{transform:rotate(12deg) scale(1.1)}72%{transform:rotate(-10deg)}78%{transform:rotate(8deg)}84%{transform:rotate(0)}}
+
+/* right-side dock */
+.dock{position:fixed;right:10px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.dk{display:flex;align-items:center;flex-direction:row-reverse;height:38px;min-width:38px;border-radius:19px;padding:0 9px;gap:0;color:#fff;font-weight:700;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.45);overflow:hidden;white-space:nowrap;transition:gap .2s,padding .2s,transform .2s,filter .2s}
+.dk svg{width:20px;height:20px;flex:none}
+.dk .lbl{max-width:0;opacity:0;overflow:hidden;transition:max-width .25s,opacity .2s}
+.dk:hover,.dk:focus-visible{gap:7px;padding:0 12px 0 11px;transform:translateX(-2px) scale(1.05);filter:brightness(1.1)}
+.dk:hover .lbl,.dk:focus-visible .lbl{max-width:220px;opacity:1}
+.dk.sell{background:linear-gradient(180deg,#1b64e8,#0d46b4)}
+.dk.agent{background:linear-gradient(180deg,#ffdc3a,#f1b800);color:#10275a}
+.dk.wa{background:linear-gradient(180deg,#25d366,#0f9a46)}
+.dk.wa{animation:waPulse 2s ease-out infinite}
+@media(prefers-reduced-motion:reduce){.wa,.wa::after,.wa svg{animation:none!important}}
+@media(max-width:480px){
+ header{padding:12px 10px 6px;gap:6px}
+ .logo{gap:5px}
+ .logo .mark{padding-top:13px}
+ .logo .mark svg{height:19px}
+ .logo .nk{font-size:32px;letter-spacing:-1px}
+ .logo .tx b{font-size:18px}
+ .logo .tx i{font-size:8px;white-space:nowrap}
+ .hr{gap:4px}
+ .reg{font-size:12.5px;padding:7px 10px;gap:4px}
+ .reg svg{width:15px;height:15px}
+ .burger{width:32px;height:32px;gap:5px}.burger span{height:3px}
+ .menu{top:60px}
+ .cat{height:92px}
+ .cat .lb{left:8px;right:8px;gap:6px}
+ .cat .lb .ic{width:28px;height:28px}.cat .lb .go{width:26px;height:26px;font-size:14px}
+ .trust div{font-size:12.5px}.trust small{font-size:10.5px}.trust svg{width:30px;height:30px}
+ .va{padding:7px 11px;font-size:14px}
+}
+@media(max-width:699px){.hero .art{width:62%}.hero h1,.hero p.hsub{max-width:62%}.pill{display:none}}
+@media(max-width:380px){.logo .tx i{display:none}.logo .nk{font-size:28px}.reg svg{display:none}}
+@media(min-width:700px){
+ .app{max-width:900px}
+ .cats{grid-template-columns:repeat(4,1fr)}
+ .cat{height:150px}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .hero{min-height:340px;padding:30px 24px}
+ .hero h1{font-size:50px;max-width:52%}
+ .hero p.hsub{font-size:22px;max-width:52%}
+ .sc{margin:6px 24px 0;padding:14px 16px 14px}
+ .sec-h,.cats,.areas,.sub2{padding-left:24px;padding-right:24px}
+ .mapbox,.cta{margin-left:24px;margin-right:24px}
+ .trust{margin:20px 24px 0}
+ .page{padding:6px 24px 24px}
+}
+@media(min-width:1000px){.app{max-width:1100px}.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+
+<header>
+  <a class="logo" href="#home">
+    <span class="mark">
+      <svg viewBox="0 0 100 24" preserveAspectRatio="none"><path d="M3 22 50 3l47 19" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g fill="#fff"><rect x="44" y="9" width="5" height="5"/><rect x="51" y="9" width="5" height="5"/><rect x="44" y="16" width="5" height="5"/><rect x="51" y="16" width="5" height="5"/></g></svg>
+      <span class="nk">NK</span>
+    </span>
+    <span class="tx"><b>PROPERTIES</b><i>Dream • Buy • Sell • Rent • Invest</i></span>
+  </a>
+  <div class="hr">
+    <span class="pill"><svg width="22" height="24" viewBox="0 0 24 26"><path d="M12 1 2 5v8c0 6 4.5 10 10 12 5.5-2 10-6 10-12V5z" fill="#22c55e"/><path d="m7 13 3.5 3.5L17 10" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>Property Portal</span>
+    <button class="reg" id="regBtn"><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="12" cy="9" r="6" fill="#10275a"/><path d="M1 28c0-8 5-11 11-11s11 3 11 11z" fill="#10275a"/><path d="M24 4v8M20 8h8" stroke="#10275a" stroke-width="3" stroke-linecap="round"/></svg><span data-i="reg_btn">Register / Login</span></button>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="menu hide" id="menu">
+    <a href="#home" data-i="m_home">🏠 Home</a>
+    <a href="#list" data-i="m_all">🔎 Sabhi Properties</a>
+    <a href="#sell" data-i="m_sell">📝 Apni Property Daalein</a>
+    <a href="#agent" data-i="m_agent">🧑‍💼 Agent Panel</a>
+    <a href="#home" id="mloc" data-i="m_loc">📍 Hamari Location (Map)</a>
+    <a href="#admin">🔐 Admin Panel</a>
+    <a id="mwa" target="_blank" rel="noopener">💬 WhatsApp</a>
+  </div>
+</header>
+<div class="langbar" role="group" aria-label="Language"><span>🌐</span><button data-l="hing">Hinglish</button><button data-l="hi">हिंदी</button><button data-l="en">English</button></div>
+
+<!-- HOME -->
+<main id="v-home">
+  <section class="sc">
+    <h2><svg width="46" height="40" viewBox="0 0 46 40"><path d="M3 20 23 3l20 17" fill="none" stroke="#1457d6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 18v18h28V18L23 7z" fill="#1457d6"/><rect x="19" y="24" width="8" height="12" fill="#fff"/></svg><span data-i="s_title">आप क्या ढूंढ रहे हैं?</span></h2>
+    <div class="tabs" id="ptabs">
+      <button class="on" data-p="buy"><svg width="26" height="24" viewBox="0 0 26 24"><path d="M2 12 13 2l11 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M5 11v11h16V11" fill="currentColor"/><rect x="11" y="15" width="4" height="7" fill="#1457d6"/></svg><span data-i="tab_buy">Buy</span></button>
+      <button data-p="rent"><svg width="28" height="24" viewBox="0 0 28 24"><path d="M2 12l6-5 5 2 5-3 8 6-7 8-3-2-3 2z" fill="#1c2f5e"/></svg><span data-i="tab_rent">Rent</span></button>
+      <button data-p="sell"><svg width="26" height="24" viewBox="0 0 26 24"><rect x="2" y="12" width="5" height="10" fill="#1c2f5e"/><rect x="10" y="7" width="5" height="15" fill="#1c2f5e"/><rect x="18" y="2" width="5" height="20" fill="#1c2f5e"/></svg><span data-i="tab_sell">Sell</span></button>
+    </div>
+    <div class="sel">
+      <svg width="26" height="30" viewBox="0 0 26 30"><path d="M13 1C7 1 3 5.5 3 11c0 7.5 10 18 10 18s10-10.5 10-18C23 5.5 19 1 13 1z" fill="#444"/><circle cx="13" cy="11" r="4" fill="#fff"/></svg>
+      <select id="loc"></select>
+      <svg width="20" height="12" viewBox="0 0 20 12"><path d="m2 2 8 8 8-8" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/></svg>
+    </div>
+    <button class="btn-search" id="btnSearch"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="12" cy="12" r="8" fill="none" stroke="#fff" stroke-width="3.5"/><path d="m18 18 8 8" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg><span data-i="btn_search">Search Properties</span></button>
+  </section>
+
+  <section class="hero">
+    <div class="art" id="heroArt"></div>
+    <h1><span data-i="h_t1">Find Your</span><em data-i="h_t2">Dream Property</em></h1>
+    <p class="hsub" data-i="h_sub">Buy • Sell • Rent • Invest</p>
+    <div class="swoosh"></div>
+  </section>
+
+
+
+  <div class="sec-h"><h3 data-i="cat_h">Popular Property Categories</h3><button class="va" id="viewAll" data-i="view_all">View All →</button></div>
+  <div class="cats" id="cats"></div>
+
+  <div class="trust">
+    <div data-go="list"><svg viewBox="0 0 40 40"><path d="M20 3 6 8v11c0 9 6 15 14 18 8-3 14-9 14-18V8z" fill="#3b82f6"/><path d="m12 20 6 6 11-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><span data-h="tr1">Verified<br>Properties</span></div>
+    <div data-go="list"><svg viewBox="0 0 40 40"><circle cx="20" cy="12" r="6" fill="#1457d6"/><circle cx="8" cy="15" r="4.5" fill="#1457d6"/><circle cx="32" cy="15" r="4.5" fill="#1457d6"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12z" fill="#1457d6"/></svg><span data-h="tr2">Trusted<br>Agents</span></div>
+    <div id="aiBtn"><svg viewBox="0 0 40 40"><path d="M7 24v-5a13 13 0 0 1 26 0v5" fill="none" stroke="#1457d6" stroke-width="4"/><rect x="3" y="21" width="8" height="12" rx="4" fill="#1457d6"/><rect x="29" y="21" width="8" height="12" rx="4" fill="#1457d6"/><path d="M33 33c0 4-4 5-9 5" fill="none" stroke="#1457d6" stroke-width="3"/></svg><span data-h="tr3">AI Assistant<small>(Hindi / English)</small></span></div>
+    <div id="waTrust" class="wa"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#22c55e"/><path d="M12 29l1.8-6A9 9 0 1 1 18 28z" fill="#fff"/><path d="M16.5 15c.5 3 3.5 6 6.5 6.5l1.5-1.8-2.5-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2.5z" fill="#22c55e"/></svg><span data-h="tr4">Chat on<br>WhatsApp</span></div>
+  </div>
+
+  <div class="sec-h"><h3 data-i="ar_h">Hamare Kshetra</h3></div>
+  <p class="sub2" data-i="ar_sub">Apna kshetra chunein, phir wahan ki properties dekhein.</p>
+  <div class="areas" id="areaChips"></div>
+
+
+
+  <div class="cta">
+    <h3 data-i="cta_h">Plot ya Makaan Chahiye?</h3>
+    <p data-i="cta_p">Price, size aur location ki details ke liye abhi WhatsApp par message karein.</p>
+    <a class="pbtn g wa" id="ctaWa" target="_blank" rel="noopener" data-i="cta_wa">Chat on WhatsApp</a>
+    <a class="pbtn y" href="#sell" data-i="cta_sell">Apni Property Bechein →</a>
+  </div>
+</main>
+
+<!-- LIST -->
+<main id="v-list" class="page hide">
+  <button class="back" data-i="bk_home" onclick="location.hash='#home'">← Home</button>
+  <h2 id="listTitle">Properties</h2>
+  <p class="sub" id="listSub"></p>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<!-- SELL -->
+<main id="v-sell" class="page hide">
+  <button class="back" data-i="bk_home" onclick="location.hash='#home'">← Home</button>
+  <div class="sellgrid">
+    <aside class="sinfo">
+      <h2 data-i="s_h">Seller Panel: Apni Zameen / Makaan Daalein</h2>
+      <p data-i="s_p1">Form bharein aur photo jodein - aapki property hamare Admin Panel mein pahunchegi. Hum check karke approve karenge, uske baad wo website par dikhegi.</p>
+      <ul>
+        <li data-i="s_l1">Bilkul free listing</li>
+        <li data-i="s_l2">Plot, makaan, dukaan, krishi bhoomi sab</li>
+        <li data-i="s_l3">Photo ke saath (max 3)</li>
+        <li data-i="s_l4">Hum khud aapko call / WhatsApp karenge</li>
+      </ul>
+      <p data-i="s_p2">Admin ke approve karte hi aapki property website par dikhne lagegi.</p>
+    </aside>
+    <form class="fm sform" id="sellForm">
+      <input type="hidden" id="s_purpose" value="buy">
+      <div class="r2"><div><label data-i="f_name">Aapka Naam</label><input id="s_name" required data-ph="p_name" placeholder="Naam likhein"></div>
+      <div><label data-i="f_mob">Mobile Number</label><input id="s_mob" type="tel" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" required data-ph="p_mob" placeholder="10 digit number"></div></div>
+      <div class="r2"><div><label data-i="f_type">Property Type</label><select id="s_type"></select></div>
+      <div><label data-i="f_area">Kshetra</label><select id="s_area"></select></div></div>
+      <div class="r2"><div><label data-i="f_vill">Gaon / Mohalla</label><input id="s_vill" data-ph="p_vill" placeholder="Jaise: Station Road"></div>
+      <div><label data-i="f_size">Size / Area</label><input id="s_size" data-ph="p_size" placeholder="1000 sq ft / 2 bigha"></div></div>
+      <div class="r2"><div><label data-i="f_pur">Bikri ya Kiraya</label><select id="s_pur"></select></div>
+      <div><label data-i="f_price">Aapki Expected Price</label><input id="s_price" data-ph="p_price" placeholder="Jaise: 8 lakh"></div></div>
+      <label data-i="f_desc">Anya Details</label><textarea id="s_desc" data-ph="p_desc" placeholder="Road facing, registry, paas mein kya hai..."></textarea>
+      <label data-i="f_photo">Property ki Photo</label>
+      <div class="photos wide" id="s_ph"></div>
+      <button class="pbtn g sbtn wa" type="submit"><svg width="20" height="20" viewBox="0 0 40 40"><path d="M20 3a17 17 0 0 0-14.5 25.5L3 37l8.8-2.3A17 17 0 1 0 20 3z" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M14 12c.8 6 6 11.5 12.5 13l2.2-2.8-4-1.8-1.8 1.4c-2-.9-3.8-2.7-4.7-4.7l1.4-1.8-1.8-4z" fill="#fff"/></svg><span data-i="btn_send">Property Bhejein</span></button>
+      <p class="note" data-i="s_note">Aapka mobile number sirf NK Properties ko dikhta hai, website par nahi.</p>
+    </form>
+  </div>
+</main>
+
+<!-- AGENT -->
+<main id="v-agent" class="page hide">
+  <button class="back" data-i="bk_home" onclick="location.hash='#home'">← Home</button>
+  <div id="g-login"></div>
+  <div id="g-main" class="hide"></div>
+</main>
+
+<!-- ADMIN -->
+<main id="v-admin" class="page hide">
+  <button class="back" onclick="location.hash='#home'">← Website</button>
+  <div id="a-login">
+    <h2>Admin Login</h2><p class="sub">Sirf NK Properties owner ke liye.</p>
+    <form class="fm" id="loginForm">
+      <label>Mobile Number</label><input id="a_phone" type="tel" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" required autocomplete="username" placeholder="10 digit number">
+      <label>Password</label><input id="a_pass" type="password" required autocomplete="current-password">
+      <button class="pbtn" type="submit">Login</button>
+    </form>
+  </div>
+  <div id="a-main" class="hide">
+    <h2>Admin Panel</h2>
+    <div id="a-warn"></div>
+    <div class="atabs" id="atabs"></div>
+    <div id="a-list"></div>
+    <div id="a-settings" class="hide"></div>
+  </div>
+</main>
+
+<footer class="ft">
+  <b>NK PROPERTIES</b>
+  <span>Dream • Buy • Sell • Rent • Invest</span>
+  <span data-i="ft_loc">📍 Tonk | Uniara | Aligarh, Rajasthan</span>
+  <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=NK+Properties+Tonk+Rajasthan" data-i="ft_map">🗺️ Google Maps par Location dekhein</a>
+  <span>WhatsApp: <a id="ftWa" target="_blank" rel="noopener" style="font-weight:700"></a></span>
+  <a href="#admin" style="opacity:.7">Admin Login</a>
+  <small>© NK Properties. All rights reserved.</small>
+    <div class="sec-h" id="locSec"><h3 data-i="loc_h">📍 Hamari Location</h3></div>
+    <div class="mapbox">
+      <p class="sub2" style="padding:0;margin-bottom:10px" data-i="map_sub">Tonk | Uniara | Aligarh, Rajasthan</p>
+      <iframe title="NK Properties Location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tonk+Rajasthan+India&z=9&output=embed"></iframe>
+      <a class="pbtn" style="display:block;text-align:center" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=NK+Properties+Tonk+Rajasthan"><span data-i="map_btn">🗺️ Google Maps kholein</span></a>
+    </div>
+</footer>
+
+<div class="dock">
+  <a class="dk sell" href="#sell" aria-label="Seller Panel"><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 11v9h12v-9" fill="#fff"/><path d="M12 13v5M9.5 15.5h5" stroke="#1457d6" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl" data-i="dk_sell">Seller Panel</span></a>
+  <a class="dk agent" href="#agent" aria-label="Agent Panel"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.2" fill="#10275a"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z" fill="#10275a"/></svg><span class="lbl" data-i="dk_agent">Agent Panel</span></a>
+  <a class="dk wa" id="callBtn" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 48 48"><path d="M24 4a20 20 0 0 0-17 30l-3 10 10.5-3A20 20 0 1 0 24 4z" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M17 15c1 6 7 12 14 14l3-3.5-5-2-2 1.6c-2-1-4-3-5-5l1.6-2-2-5z" fill="#fff"/></svg><span class="lbl">WhatsApp <b id="phoneTxt">9785480342</b></span></a>
+</div>
+</div>
+
+<script>
+/* ============ CONFIG ============ */
+// 1) Firebase config yahan paste karein (Firebase Console > Project settings > Web app).
+//    Jab tak null hai, data sirf isi browser (localStorage) mein save hota hai
+//    (yani dusre logon ko property nahi dikhegi aur seller ki property admin tak nahi pahunchegi).
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyDUl-mLRdRvcFajZmUegFtbIqiY7c2Uy08",
+  authDomain: "nk-properties-99d19.firebaseapp.com",
+  projectId: "nk-properties-99d19",
+  storageBucket: "nk-properties-99d19.firebasestorage.app",
+  messagingSenderId: "374119527017",
+  appId: "1:374119527017:web:42f826a0297621fb9168f8"
+};
+// 2) Admin: code mein koi password nahi hai. Firebase Authentication mein user banayein
+//    (Email = <mobile number>@nkproperties.in) aur Firestore mein admins/<us user ki UID> document banayein.
+//    firestore.rules publish karna zaroori hai. Poore steps SETUP.md mein hain.
+
+/* ============ PHOTOS ============
+   Ye 5 photo index.html ke SAATH, usi folder mein rakhein:
+   hero.jpg  -> upar ka bada ghar (hero)
+   plot.jpg  -> Residential Plot
+   house.jpg -> House / Villa
+   agri.jpg  -> Agricultural Land
+   shop.jpg  -> Commercial Shop (optional, na ho to drawing dikhegi)
+   Photo na mile to apne aap neeche wali drawing dikhti hai. */
+const PHOTO = { hero:"hero.jpg", plot:"plot.jpg", house:"house.jpg", agri:"agri.jpg", shop:"shop.jpg" };
+
+const TYPES = {
+  plot:{n:"Residential Plot"}, house:{n:"House / Villa"}, agri:{n:"Agricultural Land"}, shop:{n:"Commercial Shop"}
+};
+const TR={
+m_home:["🏠 Home","🏠 होम","🏠 Home"],
+m_all:["🔎 Sabhi Properties","🔎 सभी प्रॉपर्टी","🔎 All Properties"],
+m_sell:["📝 Apni Property Daalein","📝 अपनी प्रॉपर्टी डालें","📝 List Your Property"],
+m_loc:["📍 Hamari Location (Map)","📍 हमारी लोकेशन (मैप)","📍 Our Location (Map)"],
+h_t1:["Find Your","अपनी सपनों की","Find Your"],
+h_t2:["Dream Property","प्रॉपर्टी खोजें","Dream Property"],
+h_sub:["Buy • Sell • Rent • Invest","खरीदें • बेचें • किराया • निवेश","Buy • Sell • Rent • Invest"],
+s_title:["आप क्या ढूंढ रहे हैं?","आप क्या ढूंढ रहे हैं?","What are you looking for?"],
+tab_buy:["Buy","खरीदें","Buy"],tab_rent:["Rent","किराया","Rent"],tab_sell:["Sell","बेचें","Sell"],
+loc_ph:["जिला / शहर / गाँव चुनें","जिला / शहर / गाँव चुनें","Select district / city / village"],
+btn_search:["Search Properties","प्रॉपर्टी खोजें","Search Properties"],
+cat_h:["Popular Property Categories","लोकप्रिय प्रॉपर्टी श्रेणियाँ","Popular Property Categories"],
+view_all:["View All →","सभी देखें →","View All →"],
+ty_plot:["Residential Plot","आवासीय प्लॉट","Residential Plot"],
+ty_house:["House / Villa","मकान / विला","House / Villa"],
+ty_agri:["Agricultural Land","कृषि भूमि","Agricultural Land"],
+ty_shop:["Commercial Shop","व्यावसायिक दुकान","Commercial Shop"],
+tr1:["Verified<br>Properties","सत्यापित<br>प्रॉपर्टी","Verified<br>Properties"],
+tr2:["Trusted<br>Agents","भरोसेमंद<br>एजेंट","Trusted<br>Agents"],
+tr3:["AI Assistant<small>(Hindi / English)</small>","AI सहायक<small>(हिंदी / English)</small>","AI Assistant<small>(Hindi / English)</small>"],
+tr4:["Chat on<br>WhatsApp","WhatsApp पर<br>चैट करें","Chat on<br>WhatsApp"],
+ar_h:["Hamare Kshetra","हमारे क्षेत्र","Our Areas"],
+ar_sub:["Apna kshetra chunein, phir wahan ki properties dekhein.","अपना क्षेत्र चुनें, फिर वहाँ की प्रॉपर्टी देखें।","Choose your area to see the properties there."],
+loc_h:["📍 Hamari Location","📍 हमारी लोकेशन","📍 Our Location"],
+map_sub:["Tonk | Uniara | Aligarh, Rajasthan","टोंक | उनियारा | अलीगढ़, राजस्थान","Tonk | Uniara | Aligarh, Rajasthan"],
+map_btn:["🗺️ Google Maps kholein","🗺️ Google Maps खोलें","🗺️ Open Google Maps"],
+cta_h:["Plot ya Makaan Chahiye?","प्लॉट या मकान चाहिए?","Looking for a Plot or House?"],
+cta_p:["Price, size aur location ki details ke liye abhi WhatsApp par message karein.","कीमत, साइज़ और लोकेशन की जानकारी के लिए अभी WhatsApp पर मैसेज करें।","Message us on WhatsApp now for price, size and location details."],
+cta_wa:["Chat on WhatsApp","WhatsApp पर चैट करें","Chat on WhatsApp"],
+cta_sell:["Apni Property Bechein →","अपनी प्रॉपर्टी बेचें →","Sell Your Property →"],
+ft_loc:["📍 Tonk | Uniara | Aligarh, Rajasthan","📍 टोंक | उनियारा | अलीगढ़, राजस्थान","📍 Tonk | Uniara | Aligarh, Rajasthan"],
+ft_map:["🗺️ Google Maps par Location dekhein","🗺️ Google Maps पर लोकेशन देखें","🗺️ View location on Google Maps"],
+bar_call:["Call / WhatsApp","कॉल / WhatsApp","Call / WhatsApp"],
+reg_btn:["Register / Login","रजिस्टर / लॉगिन","Register / Login"],
+bk_home:["← Home","← होम","← Home"],
+l_all:["Sabhi Properties","सभी प्रॉपर्टी","All Properties"],
+l_cnt:["{n} property mili","{n} प्रॉपर्टी मिली","{n} properties found"],
+c_both:["Buy + Rent","खरीद + किराया","Buy + Rent"],c_buy:["Buy","खरीद","Buy"],c_rent:["Rent","किराया","Rent"],
+c_alltype:["Sabhi Prakar","सभी प्रकार","All Types"],c_allarea:["Sabhi Kshetra","सभी क्षेत्र","All Areas"],
+l_empty:["Abhi is selection mein koi property nahi hai.","अभी इस चयन में कोई प्रॉपर्टी नहीं है।","No properties here yet."],
+l_emptywa:["WhatsApp par poochein","WhatsApp पर पूछें","Ask on WhatsApp"],
+d_ask:["Price poochein","कीमत पूछें","Ask for price"],
+d_type:["Type","प्रकार","Type"],d_area:["Kshetra","क्षेत्र","Area"],d_vill:["Gaon / Mohalla","गाँव / मोहल्ला","Village / Locality"],
+d_size:["Size","साइज़","Size"],d_cat:["Category","श्रेणी","Category"],d_call:["Call","कॉल","Call"],
+s_h:["Seller Panel: Apni Zameen / Makaan Daalein","सेलर पैनल: अपनी ज़मीन / मकान डालें","Seller Panel: List Your Land / House"],
+s_p1:["Form bharein aur photo jodein - aapki property hamare Admin Panel mein pahunchegi. Hum check karke approve karenge, uske baad wo website par dikhegi.","फॉर्म भरें और फोटो जोड़ें - आपकी प्रॉपर्टी हमारे एडमिन पैनल में पहुँचेगी। हम जाँच कर अप्रूव करेंगे, उसके बाद वह वेबसाइट पर दिखेगी।","Fill in the form and add photos - your property reaches our Admin Panel. We will review and approve it, then it appears on the website."],
+s_l1:["Bilkul free listing","बिल्कुल फ्री लिस्टिंग","Completely free listing"],
+s_l2:["Plot, makaan, dukaan, krishi bhoomi sab","प्लॉट, मकान, दुकान, कृषि भूमि सब","Plots, houses, shops, farmland - all"],
+s_l3:["Photo ke saath (max 3)","फोटो के साथ (अधिकतम 3)","With photos (max 3)"],
+s_l4:["Hum khud aapko call / WhatsApp karenge","हम खुद आपको कॉल / WhatsApp करेंगे","We will call / WhatsApp you ourselves"],
+s_p2:["Admin ke approve karte hi aapki property website par dikhne lagegi.","एडमिन के अप्रूव करते ही आपकी प्रॉपर्टी वेबसाइट पर दिखने लगेगी।","Your property will appear on the website as soon as the admin approves it."],
+f_name:["Aapka Naam","आपका नाम","Your Name"],f_mob:["Mobile Number","मोबाइल नंबर","Mobile Number"],
+f_type:["Property Type","प्रॉपर्टी का प्रकार","Property Type"],f_area:["Kshetra","क्षेत्र","Area"],
+f_vill:["Gaon / Mohalla","गाँव / मोहल्ला","Village / Locality"],f_size:["Size / Area","साइज़ / क्षेत्रफल","Size / Area"],
+f_pur:["Bikri ya Kiraya","बिक्री या किराया","Sale or Rent"],
+o_buy:["Bikri (Buy)","बिक्री (Buy)","For Sale (Buy)"],o_rent:["Kiraya (Rent)","किराया (Rent)","For Rent"],
+f_price:["Aapki Expected Price","आपकी अपेक्षित कीमत","Your Expected Price"],f_desc:["Anya Details","अन्य जानकारी","Other Details"],
+f_photo:["Property ki Photo","प्रॉपर्टी की फोटो","Property Photo"],
+p_name:["Naam likhein","नाम लिखें","Enter your name"],p_mob:["10 digit number","10 अंकों का नंबर","10-digit number"],
+p_vill:["Jaise: Station Road","जैसे: स्टेशन रोड","e.g. Station Road"],p_size:["1000 sq ft / 2 bigha","1000 sq ft / 2 बीघा","1000 sq ft / 2 bigha"],
+p_price:["Jaise: 8 lakh","जैसे: 8 लाख","e.g. 8 lakh"],p_desc:["Road facing, registry, paas mein kya hai...","रोड फेसिंग, रजिस्ट्री, पास में क्या है...","Road facing, registry, what is nearby..."],
+btn_send:["Property Bhejein","प्रॉपर्टी भेजें","Submit Property"],
+s_note:["Aapka mobile number sirf NK Properties ko dikhta hai, website par nahi.","आपका मोबाइल नंबर सिर्फ NK Properties को दिखता है, वेबसाइट पर नहीं।","Your mobile number is visible only to NK Properties, not on the website."],
+pk_add:["📷 Photo jodein (max 3)","📷 फोटो जोड़ें (अधिकतम 3)","📷 Add photos (max 3)"],
+ok_h:["✅ Property bhej di gayi!","✅ प्रॉपर्टी भेज दी गई!","✅ Property submitted!"],
+ok_p:["Aapki property Admin ke paas review ke liye pahunch gayi hai. Approve hote hi wo website par dikhne lagegi. Hum aapko jald call / WhatsApp karenge.","आपकी प्रॉपर्टी एडमिन के पास रिव्यू के लिए पहुँच गई है। अप्रूव होते ही वह वेबसाइट पर दिखने लगेगी। हम आपको जल्द कॉल / WhatsApp करेंगे।","Your property has reached the Admin for review. It will appear on the website once approved. We will call / WhatsApp you soon."],
+ok_wa:["WhatsApp par bhi bhejein","WhatsApp पर भी भेजें","Also send on WhatsApp"],
+ai_h:["AI Assistant (Hindi / English)","AI सहायक (हिंदी / English)","AI Assistant (Hindi / English)"],
+ai_p:["Aap kya dhoondh rahe hain? Apni zaroorat WhatsApp par bhejein, hum turant jawab denge.","आप क्या ढूंढ रहे हैं? अपनी ज़रूरत WhatsApp पर भेजें, हम तुरंत जवाब देंगे।","What are you looking for? Send your need on WhatsApp and we will reply right away."],
+rg_h:["Register / Login","रजिस्टर / लॉगिन","Register / Login"],
+rg_p:["Property dene wale (seller) ke liye registration ki zaroorat nahi - seedha form bharein.","प्रॉपर्टी देने वाले (सेलर) के लिए रजिस्ट्रेशन की ज़रूरत नहीं - सीधे फॉर्म भरें।","Sellers do not need to register - just fill in the form."],
+rg_sell:["📝 Property Daalein","📝 प्रॉपर्टी डालें","📝 List Property"],
+rg_admin:["🔐 Admin Login","🔐 एडमिन लॉगिन","🔐 Admin Login"],
+rg_agent:["🧑‍💼 Agent Login / Register","🧑‍💼 एजेंट लॉगिन / रजिस्टर","🧑‍💼 Agent Login / Register"],
+dk_sell:["Seller Panel","सेलर पैनल","Seller Panel"],
+dk_agent:["Agent Panel","एजेंट पैनल","Agent Panel"],
+m_agent:["🧑‍💼 Agent Panel","🧑‍💼 एजेंट पैनल","🧑‍💼 Agent Panel"],
+c_ph:["Yahan likhein...","यहाँ लिखें...","Type here..."],
+c_send:["Bhejein","भेजें","Send"],
+c_chips:["Plot dikhao|Makaan kiraye par|20 lakh tak zameen|Apni property bechni hai","प्लॉट दिखाओ|मकान किराये पर|20 लाख तक जमीन|अपनी प्रॉपर्टी बेचनी है","Show plots|House for rent|Land under 20 lakh|I want to sell property"],
+c_greet:["Namaste! 👋 Main NK Properties ka AI Assistant hoon. Batayein - kaun si property chahiye (plot, makaan, dukaan, zameen), kis kshetra mein aur budget kitna hai?","नमस्ते! 👋 मैं NK Properties का AI सहायक हूँ। बताइए - कौन सी प्रॉपर्टी चाहिए (प्लॉट, मकान, दुकान, जमीन), किस क्षेत्र में और बजट कितना है?","Hello! 👋 I'm the NK Properties AI Assistant. Tell me what you're looking for (plot, house, shop, farmland), which area and your budget."],
+c_found:["Aapke liye {n} property mili:","आपके लिए {n} प्रॉपर्टी मिली:","I found {n} matching properties:"],
+c_none:["Is selection mein abhi koi property nahi hai. Kshetra ya budget badal kar poochein, ya WhatsApp par bataiye - hum aapke liye dhoondh denge.","इस चयन में अभी कोई प्रॉपर्टी नहीं है। क्षेत्र या बजट बदल कर पूछें, या WhatsApp पर बताइए - हम आपके लिए ढूंढ देंगे।","There are no matching properties right now. Try a different area or budget, or tell us on WhatsApp and we will find one for you."],
+c_sell:["Apni property bechne ke liye Seller form bharein - bilkul free hai. Admin approve karte hi wo website par lag jaati hai.","अपनी प्रॉपर्टी बेचने के लिए सेलर फॉर्म भरें - बिल्कुल फ्री है। एडमिन के अप्रूव करते ही वह वेबसाइट पर लग जाती है।","To sell your property, fill in the Seller form - it is free and goes live once the admin approves it."],
+c_agent:["Agent hain? Agent Panel mein register / login karke apni properties daal aur manage kar sakte hain.","एजेंट हैं? एजेंट पैनल में रजिस्टर / लॉगिन करके अपनी प्रॉपर्टी डाल और मैनेज कर सकते हैं।","Are you an agent? Register / log in to the Agent Panel to add and manage your properties."],
+c_contact:["Aap hamein seedha Call / WhatsApp kar sakte hain: +91 {ph}","आप हमें सीधे कॉल / WhatsApp कर सकते हैं: +91 {ph}","You can call / WhatsApp us directly at +91 {ph}"],
+c_loc:["Hamare kshetra: {areas}. Office ki location ke liye Home page par Google Maps dekhein.","हमारे क्षेत्र: {areas}। ऑफिस की लोकेशन के लिए होम पेज पर Google Maps देखें।","Our areas: {areas}. See Google Maps on the Home page for our office location."],
+c_fb:["Maaf kijiye, main samajh nahi paya. Property ka type (plot / makaan / dukaan / zameen), kshetra aur budget batayein. Jaise: 'Tonk mein 20 lakh tak plot'.","माफ़ कीजिए, मैं समझ नहीं पाया। प्रॉपर्टी का प्रकार (प्लॉट / मकान / दुकान / जमीन), क्षेत्र और बजट बताएं। जैसे: 'टोंक में 20 लाख तक प्लॉट'।","Sorry, I didn't get that. Tell me the property type (plot / house / shop / land), area and budget. For example: 'plot in Tonk under 20 lakh'."],
+c_thx:["Aapka shukriya! 🙏 Aur kuch chahiye to poochiye.","आपका शुक्रिया! 🙏 और कुछ चाहिए तो पूछिए।","You're welcome! 🙏 Ask me anything else."],
+c_wabtn:["💬 WhatsApp par baat karein","💬 WhatsApp पर बात करें","💬 Chat on WhatsApp"],
+c_allbtn:["🔎 Sabhi dekhein","🔎 सभी देखें","🔎 See all"]
+};
+const LI={hing:0,hi:1,en:2};
+let lang=(()=>{try{const v=localStorage.getItem("nk_lang");return LI[v]!==undefined?v:"hing"}catch(e){return "hing"}})();
+const t=k=>{const a=TR[k];return a?a[LI[lang]]:k};
+const tn=k=>t("ty_"+k);
+const AREA_HI={Tonk:"टोंक",Uniara:"उनियारा",Aligarh:"अलीगढ़",Jaipur:"जयपुर","Sawai Madhopur":"सवाई माधोपुर",Karwar:"करवर",Indergarh:"इंदरगढ़"};
+const an=a=>lang==="hi"&&AREA_HI[a]?AREA_HI[a]:a;
+function applyLang(){
+  document.documentElement.lang=lang==="en"?"en":"hi";
+  document.querySelectorAll("[data-i]").forEach(e=>{e.textContent=t(e.dataset.i)});
+  document.querySelectorAll("[data-h]").forEach(e=>{e.innerHTML=t(e.dataset.h)});
+  document.querySelectorAll("[data-ph]").forEach(e=>{e.placeholder=t(e.dataset.ph)});
+  document.querySelectorAll(".langbar button").forEach(b=>b.classList.toggle("on",b.dataset.l===lang));
+  applySettings();renderCats();
+  photoPicker($("#s_ph"),sellPh);
+  if((location.hash||"#home")==="#list")renderList();
+}
+const SET_VER=2;
+const DEF_SETTINGS = { ver:SET_VER, phone:"9785480342", areas:["Tonk","Uniara","Aligarh","Jaipur","Sawai Madhopur","Karwar","Indergarh"] };
+const mergeSettings=o=>{o=o&&typeof o==="object"?{...o}:{};if(o.ver!==SET_VER)delete o.areas;return {...DEF_SETTINGS,...o,ver:SET_VER}};
+
+/* ============ helpers ============ */
+const $ = s => document.querySelector(s);
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const uid = () => Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
+
+/* Database se aaya data bharose layak nahi: photo / type / status ko jaanchein */
+const PHOTO_RE=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/]+={0,2}$/;
+const clean=p=>({...p,
+  photos:(Array.isArray(p.photos)?p.photos:[]).filter(x=>typeof x==="string"&&PHOTO_RE.test(x)).slice(0,3),
+  type:Object.prototype.hasOwnProperty.call(TYPES,p.type)?p.type:"plot",
+  purpose:p.purpose==="rent"?"rent":"buy",
+  status:["pending","approved","rejected"].includes(p.status)?p.status:"pending"});
+
+/* ============ art (SVG fallbacks) ============ */
+function houseSVG(){return `<svg viewBox="0 0 400 260" preserveAspectRatio="xMaxYMax meet"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27508f"/><stop offset="1" stop-color="#0c2250"/></linearGradient><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ff9d2e"/></linearGradient></defs><rect width="400" height="260" fill="url(#sk)"/><path d="M0 235h400v25H0z" fill="#12361f"/><ellipse cx="40" cy="190" rx="38" ry="55" fill="#0d3a22"/><ellipse cx="385" cy="170" rx="30" ry="70" fill="#0d3a22"/><rect x="80" y="130" width="260" height="105" fill="#e9edf5"/><rect x="60" y="62" width="150" height="76" fill="#cfd6e4"/><rect x="60" y="56" width="165" height="10" fill="#3a3f4a"/><rect x="210" y="40" width="40" height="95" fill="#8a5a3c"/><rect x="215" y="115" width="140" height="10" fill="#2d323d"/><rect x="95" y="145" width="45" height="75" fill="url(#gl)"/><rect x="150" y="145" width="45" height="75" fill="url(#gl)"/><rect x="265" y="140" width="62" height="80" fill="url(#gl)"/><rect x="85" y="75" width="40" height="50" fill="url(#gl)"/><rect x="135" y="75" width="40" height="50" fill="url(#gl)"/><rect x="85" y="132" width="250" height="5" fill="#2d323d"/></svg>`}
+function catSVG(t){
+ const m={
+ plot:`<rect width="300" height="120" fill="#7fb7e6"/><path d="M0 52h300v68H0z" fill="#5fae45"/><path d="M0 62 120 52 300 70M20 120 110 58M150 120 190 56M260 120 240 60" stroke="#e7d968" stroke-width="2.5" fill="none"/>`,
+ house:`<rect width="300" height="120" fill="#6fa8dc"/><rect x="110" y="30" width="110" height="80" fill="#e9edf5"/><rect x="90" y="48" width="70" height="36" fill="#c8cfdd"/><rect x="125" y="44" width="28" height="36" fill="#ffc261"/><rect x="170" y="44" width="40" height="36" fill="#ffc261"/><rect x="0" y="100" width="300" height="20" fill="#2f6b34"/>`,
+ agri:`<rect width="300" height="120" fill="#f5a35a"/><circle cx="150" cy="58" r="22" fill="#ffe29a"/><rect y="62" width="300" height="58" fill="#3f9a3a"/><path d="M150 62 20 120M150 62 80 120M150 62 150 120M150 62 220 120M150 62 280 120" stroke="#7fd25a" stroke-width="5"/>`,
+ shop:`<rect width="300" height="120" fill="#8fc0ee"/><rect x="95" y="20" width="120" height="90" fill="#24467f"/><g fill="#7ec3ff"><rect x="102" y="28" width="26" height="28"/><rect x="134" y="28" width="26" height="28"/><rect x="166" y="28" width="26" height="28"/><rect x="102" y="62" width="26" height="28"/><rect x="134" y="62" width="26" height="28"/><rect x="166" y="62" width="26" height="28"/></g><rect x="40" y="55" width="55" height="55" fill="#d4d9e3"/><rect y="105" width="300" height="15" fill="#3f7a3a"/>`};
+ return `<svg class="bg" viewBox="0 0 300 120" preserveAspectRatio="xMidYMid slice">${m[t]||m.house}</svg>`;
+}
+/* photo (jpg) dikhao; na mile to drawing */
+function catFB(el,k,keepBg){const h=catSVG(k);el.outerHTML=keepBg?h:h.replace('class="bg"','')}
+function typeImg(k,bg){return `<img ${bg?'class="bg" ':''}src="${PHOTO[k]||""}" alt="" loading="lazy" onerror="catFB(this,'${k}',${bg?1:0})">`}
+const catIcons={
+ plot:'<svg width="18" height="20" viewBox="0 0 26 30"><path d="M13 1C7 1 3 5.5 3 11c0 7.5 10 18 10 18s10-10.5 10-18C23 5.5 19 1 13 1z" fill="#10275a"/><circle cx="13" cy="11" r="4" fill="#fff"/></svg>',
+ house:'<svg width="20" height="18" viewBox="0 0 26 24"><path d="M2 12 13 2l11 10" fill="none" stroke="#10275a" stroke-width="3"/><path d="M5 11v11h16V11" fill="#10275a"/></svg>',
+ agri:'<svg width="18" height="20" viewBox="0 0 20 24"><path d="M10 23V8M10 8C6 8 4 5 4 2c4 0 6 2 6 6zm0 0c4 0 6-3 6-6-4 0-6 2-6 6zM10 16c-4 0-6-3-6-6 4 0 6 2 6 6zm0 0c4 0 6-3 6-6-4 0-6 2-6 6z" fill="#10275a" stroke="#10275a" stroke-width="1.5"/></svg>',
+ shop:'<svg width="18" height="20" viewBox="0 0 22 24"><path d="M2 8h18l-1 14H3z" fill="#10275a"/><path d="M7 8V6a4 4 0 0 1 8 0v2" fill="none" stroke="#10275a" stroke-width="2.5"/></svg>'
+};
+
+/* ============ data layer ============ */
+let fb=null, fdb=null, fauth=null;
+function loadScript(src){return new Promise((res,rej)=>{const t=document.createElement("script");t.src=src;t.onload=res;t.onerror=rej;document.head.appendChild(t)})}
+async function loadFirebase(){const b="https://www.gstatic.com/firebasejs/10.12.2/";await loadScript(b+"firebase-app-compat.js");await Promise.all([loadScript(b+"firebase-firestore-compat.js"),loadScript(b+"firebase-auth-compat.js")])}
+const Store = {
+  mode:"local",
+  async init(){
+    if(FIREBASE_CONFIG){
+      try{await loadFirebase();firebase.initializeApp(FIREBASE_CONFIG);fdb=firebase.firestore();fauth=firebase.auth();this.mode="firebase"}catch(e){console.warn(e);toast("Firebase connect nahi hua")}
+    }
+  },
+  async list(){
+    if(this.mode==="firebase"){
+      // Rules filter nahi karte: har query wahi maange jiski permission hai.
+      // Seller naam/mobile alag "propertyPrivate" collection mein hai.
+      const col=fdb.collection("properties"),priv=fdb.collection("propertyPrivate");
+      const rows=s=>s.docs.map(d=>({...d.data(),id:d.id}));
+      if(isAdmin){
+        const [a,b]=await Promise.all([col.get(),priv.get()]);
+        const m={};b.docs.forEach(d=>m[d.id]=d.data());
+        return rows(a).map(p=>clean({...p,...(m[p.id]||{})}));
+      }
+      const all=rows(await col.where("status","==","approved").get());
+      if(AG){const own=rows(await col.where("agentId","==",AG.id).get());own.forEach(p=>{const i=all.findIndex(x=>x.id===p.id);if(i<0)all.push(p);else all[i]=p})}
+      return all.map(clean);
+    }
+    // Bina Firebase: sirf dekhne ke liye
+    try{const v=JSON.parse(localStorage.getItem("nk_props")||"null");if(Array.isArray(v))return v.map(p=>{const c=clean(p);delete c.sellerName;delete c.sellerMobile;return c})}catch(e){}
+    return seedData();
+  },
+  async save(p){
+    if(this.mode!=="firebase")throw new Error("Online database juda nahi hai");
+    const isNew=!p.id;p.id=p.id||fdb.collection("properties").doc().id;
+    const {id,sellerName,sellerMobile,...pub}=clean(p);
+    const batch=fdb.batch();
+    batch.set(fdb.collection("properties").doc(id),pub);
+    // Naye record ya admin ke edit par hi private jaankari likhein
+    if(isNew||isAdmin||sellerMobile!==undefined)batch.set(fdb.collection("propertyPrivate").doc(id),{sellerName:sellerName||"",sellerMobile:sellerMobile||""});
+    await batch.commit();return p;
+  },
+  async remove(id){
+    if(this.mode!=="firebase")throw new Error("Online database juda nahi hai");
+    const batch=fdb.batch();
+    batch.delete(fdb.collection("properties").doc(id));
+    batch.delete(fdb.collection("propertyPrivate").doc(id));
+    await batch.commit();
+  },
+  async settings(){
+    if(this.mode==="firebase"){try{const d=await fdb.collection("settings").doc("main").get();if(d.exists)return mergeSettings(d.data())}catch(e){}return {...DEF_SETTINGS}}
+    try{return mergeSettings(JSON.parse(localStorage.getItem("nk_set")||"{}"))}catch(e){return {...DEF_SETTINGS}}
+  },
+  async saveSettings(s){
+    if(this.mode==="firebase"){await fdb.collection("settings").doc("main").set(s);return}
+    throw new Error("Online database juda nahi hai");
+  }
+};
+function seedData(){
+  const n=Date.now();
+  const mk=(i,title,type,area,village,size,price,purpose)=>({id:"demo"+i,title,type,purpose,area,village,size,price,desc:"Demo property - admin panel se delete ya edit karein.",photos:[],sellerName:"Demo",sellerMobile:"9785480342",status:"approved",createdAt:n-i*1000});
+  return [
+    mk(1,"Main road par Residential Plot","plot","Tonk","Civil Lines","150 gaj","₹ 18 Lakh","buy"),
+    mk(2,"2 BHK Makaan","house","Uniara","Ward 5","1200 sq ft","₹ 28 Lakh","buy"),
+    mk(3,"Upjaau Krishi Bhoomi","agri","Aligarh","Aligarh Gaon","2 Bigha","₹ 9 Lakh / Bigha","buy"),
+    mk(4,"Market mein Dukaan","shop","Tonk","Bada Bazar","12x20 ft","₹ 6,000 / mahina","rent")
+  ];
+}
+
+/* ============ state ============ */
+let S={...DEF_SETTINGS}, PROPS=[], purpose="buy", fType="all", fArea="all", isAdmin=false, aTab="all", fPur="all";
+const waNum=()=>"91"+S.phone.replace(/\D/g,"").slice(-10);
+const waLink=t=>`https://wa.me/${waNum()}?text=${encodeURIComponent(t||"Namaste, mujhe NK Properties se property ki jaankari chahiye.")}`;
+
+function applySettings(){
+  $("#phoneTxt").textContent=S.phone;
+  $("#callBtn").href=waLink();
+  $("#mwa").href=waLink();
+  $("#ctaWa").href=waLink("Namaste, mujhe plot / makaan ki jaankari chahiye.");
+  $("#ftWa").href=waLink();$("#ftWa").textContent="+91 "+S.phone.slice(0,5)+" "+S.phone.slice(5);
+  $("#areaChips").innerHTML=S.areas.map(a=>`<button data-a="${esc(a)}">📍 ${esc(an(a))}</button>`).join("");
+  document.querySelectorAll("#areaChips button").forEach(b=>b.onclick=()=>{fPur="all";fType="all";fArea=b.dataset.a;go("list")});
+  const opts=`<option value="all">${t("loc_ph")}</option>`+S.areas.map(a=>`<option value="${esc(a)}">${esc(an(a))}</option>`).join("");
+  const cur=$("#loc").value;$("#loc").innerHTML=opts;if(S.areas.includes(cur))$("#loc").value=cur;
+  {const c=$("#s_area").value;$("#s_area").innerHTML=S.areas.map(a=>`<option value="${esc(a)}">${esc(an(a))}</option>`).join("");if(S.areas.includes(c))$("#s_area").value=c}
+  {const c=$("#s_type").value;$("#s_type").innerHTML=Object.keys(TYPES).map(k=>`<option value="${k}">${tn(k)}</option>`).join("");if(TYPES[c])$("#s_type").value=c}
+  {const c=$("#s_pur").value||"buy";$("#s_pur").innerHTML=`<option value="buy">${t("o_buy")}</option><option value="rent">${t("o_rent")}</option>`;$("#s_pur").value=c}
+}
+
+/* ============ render ============ */
+function renderCats(){
+  $("#cats").innerHTML=Object.entries(TYPES).map(([k,v])=>`<div class="cat" data-t="${k}">${typeImg(k,true)}<div class="lb"><span class="ic">${catIcons[k]}</span><span>${tn(k)}</span><span class="go">›</span></div></div>`).join("");
+  document.querySelectorAll(".cat").forEach(c=>c.onclick=()=>{fType=c.dataset.t;fArea="all";fPur="all";go("list")});
+}
+function cardHTML(p){
+  const img=p.photos&&p.photos[0]?`<img src="${p.photos[0]}" alt="">`:typeImg(p.type,false);
+  return `<div class="pc" data-id="${esc(p.id)}"><div class="im">${img}<span class="tag ${p.purpose==="rent"?"rent":""}">${p.purpose==="rent"?t("c_rent"):t("c_buy")}</span></div><div class="bd"><h4>${esc(p.title||TYPES[p.type]?.n)}</h4><div class="pr">${esc(p.price||t("d_ask"))}</div><div class="mt">📍 ${esc(p.village?p.village+", ":"")}${esc(an(p.area))} &nbsp;•&nbsp; ${esc(p.size||"")}</div>${p.agentName?`<div class="mt agtag">🧑‍💼 Agent: ${esc(p.agentName)}</div>`:""}</div></div>`;
+}
+function renderList(){
+  const pub=PROPS.filter(p=>p.status==="approved");
+  let rows=pub.filter(p=>(fType==="all"||p.type===fType)&&(fArea==="all"||p.area===fArea)&&(fPur==="all"||p.purpose===fPur));
+  rows.sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+  $("#listTitle").textContent=(fType==="all"?t("l_all"):tn(fType))+(fPur==="rent"?" ("+t("c_rent")+")":fPur==="buy"?" ("+t("c_buy")+")":"");
+  $("#listSub").textContent=t("l_cnt").replace("{n}",rows.length)+(fArea!=="all"?" - "+an(fArea):"");
+  const grp=(attr,cur,items)=>`<div class="chipgrp">${items.map(([k,n])=>`<button data-${attr}="${esc(k)}" class="${cur===k?"on":""}">${esc(n)}</button>`).join("")}</div>`;
+  $("#chips").innerHTML=grp("p",fPur,[["all",t("c_both")],["buy",t("c_buy")],["rent",t("c_rent")]])+
+    grp("t",fType,[["all",t("c_alltype")],...Object.keys(TYPES).map(k=>[k,tn(k)])])+
+    grp("a",fArea,[["all",t("c_allarea")],...S.areas.map(a=>[a,an(a)])]);
+  document.querySelectorAll("#chips button").forEach(b=>b.onclick=()=>{
+    if(b.dataset.p!==undefined)fPur=b.dataset.p;else if(b.dataset.t!==undefined)fType=b.dataset.t;else fArea=b.dataset.a;
+    renderList();
+  });
+  $("#grid").innerHTML=rows.length?rows.map(cardHTML).join(""):`<div class="empty" style="grid-column:1/-1">${t("l_empty")}<br><br><button class="pbtn g wa" style="max-width:260px;margin-left:auto;margin-right:auto" onclick="window.open('${waLink("Mujhe property chahiye")}')">${t("l_emptywa")}</button></div>`;
+  document.querySelectorAll("#grid .pc").forEach(c=>c.onclick=()=>openDetail(c.dataset.id));
+}
+function modal(html){
+  const m=document.createElement("div");m.className="mo";m.innerHTML=`<div class="bx"><button class="x">×</button>${html}</div>`;
+  m.onclick=e=>{if(e.target===m)m.remove()};m.querySelector(".x").onclick=()=>m.remove();document.body.appendChild(m);return m;
+}
+function openDetail(id){
+  const p=PROPS.find(x=>x.id===id);if(!p)return;
+  const gal=p.photos&&p.photos.length?p.photos.map(s=>`<img src="${s}" alt="">`).join(""):typeImg(p.type,false);
+  const msg=`Namaste, mujhe ye property chahiye: ${p.title} (${p.village||""} ${p.area}) - ${p.price||""}`;
+  const num=p.agentMobile?"91"+String(p.agentMobile).replace(/\D/g,"").slice(-10):waNum();
+  modal(`<h3>${esc(p.title)}</h3><div class="gal">${gal}</div><div class="pr" style="color:#1457d6;font-weight:800;font-size:22px">${esc(p.price||t("d_ask"))}</div>
+  <div class="kv"><span>${t("d_type")}</span><b>${tn(p.type)}</b><span>${t("d_area")}</span><b>${esc(an(p.area))}</b><span>${t("d_vill")}</span><b>${esc(p.village||"-")}</b><span>${t("d_size")}</span><b>${esc(p.size||"-")}</b><span>${t("d_cat")}</span><b>${p.purpose==="rent"?t("c_rent"):t("c_buy")}</b></div>
+  <p style="white-space:pre-wrap">${esc(p.desc||"")}</p>${p.agentName?`<p class="agtag" style="margin-top:8px">🧑‍💼 Agent: ${esc(p.agentName)}</p>`:""}
+  <div class="row"><a class="pbtn g wa" style="text-align:center" target="_blank" rel="noopener" href="https://wa.me/${num}?text=${encodeURIComponent(msg)}">WhatsApp</a><a class="pbtn" style="text-align:center" href="tel:+${num}">${t("d_call")}</a></div>`);
+}
+
+/* ============ photos ============ */
+function compress(file,max=800,q=.6){
+  return new Promise((res,rej)=>{
+    const r=new FileReader();r.onerror=rej;
+    r.onload=()=>{const im=new Image();im.onerror=rej;im.onload=()=>{
+      const k=Math.min(1,max/Math.max(im.width,im.height));const c=document.createElement("canvas");
+      c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",q))};im.src=r.result};
+    r.readAsDataURL(file);
+  });
+}
+function photoPicker(box,arr){
+  if(box.classList.contains("wide"))return widePicker(box,arr);
+  function draw(){
+    box.innerHTML=arr.map((s,i)=>`<div class="ph"><img src="${s}"><b data-i="${i}">×</b></div>`).join("")+(arr.length<3?`<label class="addph">📷 Photo jodein<br>${arr.length}/3<input type="file" accept="image/*" multiple hidden></label>`:"");
+    box.querySelectorAll("b").forEach(b=>b.onclick=()=>{arr.splice(+b.dataset.i,1);draw()});
+    const inp=box.querySelector("input");
+    if(inp)inp.onchange=async()=>{for(const f of [...inp.files].slice(0,3-arr.length)){try{arr.push(await compress(f))}catch(e){toast("Photo load nahi hui")}}draw()};
+  }
+  draw();
+}
+function widePicker(box,arr){
+  function draw(){
+    box.innerHTML=(arr.length?`<div class="row2">${arr.map((s,i)=>`<div class="ph"><img src="${s}"><b data-i="${i}">×</b></div>`).join("")}</div>`:"")+
+      (arr.length<3?`<label class="addph wide">${t("pk_add")}<input type="file" accept="image/*" multiple hidden></label>`:"")+`<div class="cnt">${arr.length}/3</div>`;
+    box.querySelectorAll("b").forEach(b=>b.onclick=()=>{arr.splice(+b.dataset.i,1);draw()});
+    const inp=box.querySelector("input");
+    if(inp)inp.onchange=async()=>{for(const f of [...inp.files].slice(0,3-arr.length)){try{arr.push(await compress(f))}catch(e){toast("Photo load nahi hui")}}draw()};
+  }
+  draw();
+}
+
+/* ============ sell form ============ */
+const sellPh=[];
+function initSell(){
+  photoPicker($("#s_ph"),sellPh);
+  $("#sellForm").onsubmit=async e=>{
+    e.preventDefault();
+    // Seller ki property pehle "pending" mein jaati hai. Admin approve kare tabhi website par dikhti hai.
+    const p={title:`${TYPES[$("#s_type").value].n} - ${$("#s_area").value}`,type:$("#s_type").value,purpose:$("#s_pur").value||"buy",area:$("#s_area").value,village:$("#s_vill").value.trim(),size:$("#s_size").value.trim(),price:$("#s_price").value.trim(),desc:$("#s_desc").value.trim(),photos:[...sellPh],sellerName:$("#s_name").value.trim(),sellerMobile:$("#s_mob").value.trim(),status:"pending",createdAt:Date.now()};
+    if(Store.mode!=="firebase"){
+      // Database nahi hai to jhootha "bhej diya" na dikhayein; WhatsApp se bhejein
+      modal(`<h3>Online form abhi chalu nahi hai</h3><p style="margin:8px 0 4px">Aapki jaankari abhi bheji nahi gayi hai. Neeche button dabakar WhatsApp par bhejein, photo bhi wahin jodein.</p><a class="pbtn g wa" style="display:block;text-align:center" target="_blank" rel="noopener" href="${esc(waLink(`Namaste, meri property: ${p.title}, ${p.village}, ${p.size}, ${p.price}. ${p.desc} Naam: ${p.sellerName}, Mobile: ${p.sellerMobile}`))}">WhatsApp par bhejein</a>`);
+      return;
+    }
+    try{await Store.save(p)}catch(err){return toast("Save nahi hua, dobara try karein")}
+    try{PROPS=await Store.list()}catch(err){}
+    e.target.reset();sellPh.length=0;photoPicker($("#s_ph"),sellPh);applySettings();
+    location.hash="#home";
+    modal(`<h3>${t("ok_h")}</h3><p style="margin:8px 0 4px">${t("ok_p")}</p><a class="pbtn g wa" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${waLink(`Namaste, maine NK Properties par apni ${p.title} (${p.size}) bheji hai. Naam: ${p.sellerName}`)}">${t("ok_wa")}</a>`);
+  };
+}
+
+/* ============ admin ============ */
+async function isAdminUser(u){
+  if(!u)return false;
+  try{return (await fdb.collection("admins").doc(u.uid).get()).exists}catch(e){return false}
+}
+async function adminLogin(phone,pass){
+  if(Store.mode!=="firebase")throw new Error("Admin login ke liye Firebase jodna zaroori hai");
+  phone=String(phone).replace(/\D/g,"").slice(-10);
+  const cred=await fauth.signInWithEmailAndPassword(phone+"@nkproperties.in",pass);
+  if(!await isAdminUser(cred.user)){await fauth.signOut();return false}
+  isAdmin=true;AG=null;return true;
+}
+let adminOpened=false;
+async function showAdmin(){
+  $("#a-login").classList.toggle("hide",isAdmin);
+  $("#a-main").classList.toggle("hide",!isAdmin);
+  if(isAdmin){
+    // Admin khulte hi nayi (pending) properties ka list taza karke dikhao
+    try{PROPS=await Store.list()}catch(e){}
+    if(!adminOpened){adminOpened=true;if(PROPS.some(p=>p.status==="pending"))aTab="pending"}
+    renderAdmin();
+  }
+}
+function renderAdmin(){
+  const cnt=s=>PROPS.filter(p=>p.status===s).length;
+  $("#a-warn").innerHTML=`<div class="awarn ok">✅ Online database juda hai. Seller ki property pehle yahan <b>Pending</b> mein aati hai; Approve karte hi website par dikhti hai.</div>`;
+  const tabs=[["all","All",0],["pending","Pending",cnt("pending")],["approved","Live",0],["rejected","Rejected",0],["agents","👥 Agents",0],["settings","⚙ Settings",0]];
+  $("#atabs").innerHTML=tabs.map(([k,n,c])=>`<button data-k="${k}" class="${aTab===k?"on":""}">${n}${c?`<b>${c}</b>`:""}</button>`).join("")+`<button id="addNew" style="background:var(--green)">➕ Nayi Property</button><button id="logoutBtn" style="background:#d92d3a">Logout</button>`;
+  document.querySelectorAll("#atabs button[data-k]").forEach(b=>b.onclick=()=>{aTab=b.dataset.k;renderAdmin()});
+  $("#addNew").onclick=()=>propForm();
+  $("#logoutBtn").onclick=async()=>{if(fauth)await fauth.signOut();isAdmin=false;adminOpened=false;try{PROPS=await Store.list()}catch(e){}showAdmin()};
+  const isSet=aTab==="settings";
+  $("#a-list").classList.toggle("hide",isSet);$("#a-settings").classList.toggle("hide",!isSet);
+  if(isSet)return renderSettings();
+  if(aTab==="agents")return renderAgentsAdmin();
+  const rows=PROPS.filter(p=>aTab==="all"||p.status===aTab).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+  $("#a-list").innerHTML=rows.length?rows.map(p=>`<div class="ar"><div class="th">${p.photos&&p.photos[0]?`<img src="${p.photos[0]}">`:typeImg(p.type,false)}</div><div class="in"><h4>${esc(p.title)}</h4><div class="mt">${TYPES[p.type]?.n} • ${p.purpose==="rent"?"Rent":"Buy"} • ${esc(p.area)} ${esc(p.village||"")}</div><div class="mt">${esc(p.size||"")} • <b>${esc(p.price||"")}</b></div><div class="mt">👤 ${esc(p.sellerName||"-")} ${esc(p.sellerMobile||"")}</div><span class="st ${p.status}">${p.status}</span>
+  <div class="acts" data-id="${esc(p.id)}">${p.status!=="approved"?'<button class="ok" data-a="ok">✅ Approve</button>':""}${p.status!=="rejected"?'<button class="no" data-a="no">Reject</button>':""}<button data-a="edit">✏ Edit</button><button data-a="del">🗑 Delete</button>${p.sellerMobile?`<button data-a="wa">💬 Seller</button>`:""}</div></div></div>`).join(""):`<div class="empty">Koi property nahi.</div>`;
+  document.querySelectorAll("#a-list .acts button").forEach(b=>b.onclick=async()=>{
+    const id=b.parentElement.dataset.id,p=PROPS.find(x=>x.id===id),a=b.dataset.a;
+    if(a==="edit")return propForm(p);
+    if(a==="wa")return window.open(`https://wa.me/91${p.sellerMobile.replace(/\D/g,"").slice(-10)}?text=${encodeURIComponent("Namaste "+(p.sellerName||"")+", NK Properties se bol rahe hain, aapki property ke baare mein.")}`,"_blank");
+    try{
+      if(a==="del"){if(!confirm("Pakka delete karein?"))return;await Store.remove(id)}
+      else{p.status=a==="ok"?"approved":"rejected";await Store.save(p)}
+      PROPS=await Store.list();renderAdmin();toast(a==="ok"?"Approve ho gayi - ab website par live hai":"Ho gaya");
+    }catch(err){toast("Nahi hua: "+(err.code||err.message))}
+  });
+}
+function propForm(p,agent,after){
+  const e=p||{type:"plot",purpose:"buy",area:S.areas[0],photos:[]};const ph=[...(e.photos||[])];
+  const m=modal(`<h3>${p?"Property Edit":"Nayi Property Jodein"}</h3><form class="fm" style="padding:0">
+  <label>Website par Title</label><input id="f_title" required value="${esc(e.title||"")}">
+  <div class="r2"><div><label>Type</label><select id="f_type">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${e.type===k?"selected":""}>${v.n}</option>`).join("")}</select></div>
+  <div><label>Category</label><select id="f_pur"><option value="buy" ${e.purpose==="buy"?"selected":""}>Buy (Bikri)</option><option value="rent" ${e.purpose==="rent"?"selected":""}>Rent (Kiraya)</option></select></div></div>
+  <div class="r2"><div><label>Kshetra</label><select id="f_area">${S.areas.map(a=>`<option ${e.area===a?"selected":""}>${esc(a)}</option>`).join("")}</select></div>
+  <div><label>Gaon / Mohalla</label><input id="f_vill" value="${esc(e.village||"")}"></div></div>
+  <div class="r2"><div><label>Size</label><input id="f_size" value="${esc(e.size||"")}"></div><div><label>Price (website par)</label><input id="f_price" value="${esc(e.price||"")}"></div></div>
+  ${agent?"":`<div class="r2"><div><label>Seller Naam</label><input id="f_sn" value="${esc(e.sellerName||"")}"></div><div><label>Seller Mobile</label><input id="f_sm" type="tel" value="${esc(e.sellerMobile||"")}"></div></div>`}
+  <label>Description</label><textarea id="f_desc">${esc(e.desc||"")}</textarea>
+  <label>Photos (max 3)</label><div class="photos" id="f_ph"></div>
+  <button class="pbtn g" type="submit">${agent?"📨 Approval ke liye bhejein":"✅ Website par Lagayein"}</button></form>`);
+  photoPicker(m.querySelector("#f_ph"),ph);
+  m.querySelector("form").onsubmit=async ev=>{
+    ev.preventDefault();const q=s=>m.querySelector(s).value.trim();
+    const np={...e,title:q("#f_title"),type:q("#f_type"),purpose:q("#f_pur"),area:q("#f_area"),village:q("#f_vill"),size:q("#f_size"),price:q("#f_price"),...(agent?{sellerName:agent.name,sellerMobile:agent.mobile,agentId:agent.id,agentName:agent.name,agentMobile:agent.mobile}:{sellerName:q("#f_sn"),sellerMobile:q("#f_sm")}),desc:q("#f_desc"),photos:ph,status:agent?"pending":"approved",createdAt:e.createdAt||Date.now()};
+    try{await Store.save(np)}catch(err){return toast("Save nahi hua: "+(err.code||err.message))}
+    PROPS=await Store.list();m.remove();(after||renderAdmin)();toast(agent?"Save ho gaya - Admin approval ke baad live hogi":"Save ho gaya - website par live");
+  };
+}
+function renderSettings(){
+  $("#a-settings").innerHTML=`<form class="fm" id="setForm">
+  <label>Phone / WhatsApp Number (10 digit)</label><input id="st_phone" value="${esc(S.phone)}" maxlength="10">
+  <label>Kshetra list (comma se alag karein)</label><textarea id="st_areas">${esc(S.areas.join(", "))}</textarea>
+  <button class="pbtn" type="submit">Settings Save Karein</button></form>
+  <div class="fm" style="margin-top:14px"><label>Backup</label><div class="row"><button class="pbtn" id="bkExp" type="button">Export JSON</button><label class="pbtn y" style="text-align:center;margin:16px 0 0;font-size:16px;color:#10275a">Import<input id="bkImp" type="file" accept="application/json" hidden></label></div></div>`;
+  $("#setForm").onsubmit=async ev=>{ev.preventDefault();
+    const ph=$("#st_phone").value.replace(/\D/g,"");if(ph.length!==10)return toast("10 digit number daalein");
+    const areas=$("#st_areas").value.split(",").map(s=>s.trim()).filter(Boolean);if(!areas.length)return toast("Kam se kam ek kshetra");
+    S={...S,phone:ph,areas,ver:SET_VER};await Store.saveSettings(S);applySettings();toast("Settings save ho gayi")};
+  $("#bkExp").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({props:PROPS,settings:S})],{type:"application/json"}));a.download="nk-backup.json";a.click()};
+  $("#bkImp").onchange=async ev=>{try{const d=JSON.parse(await ev.target.files[0].text());for(const p of d.props||[])await Store.save(p);if(d.settings){S={...S,...d.settings};await Store.saveSettings(S)}PROPS=await Store.list();applySettings();renderAdmin();toast("Import ho gaya")}catch(err){toast("File galat hai")}};
+}
+
+/* ============ agents ============ */
+const AG_DOMAIN="@agent.nkproperties.in";
+let AG=null, gMode="login";
+let agBusy=false;
+const Agents={
+  async list(){const s=await fdb.collection("agents").get();return s.docs.map(d=>({...d.data(),id:d.id}))},
+  async put(a){const {id,...d}=a;await fdb.collection("agents").doc(id).set(d)},
+  async del(id){await fdb.collection("agents").doc(id).delete()},
+  async register(name,mobile,pass){
+    const email=mobile+AG_DOMAIN;let cred,created=false;
+    try{cred=await fauth.createUserWithEmailAndPassword(email,pass);created=true}
+    catch(e){if(e.code!=="auth/email-already-in-use")throw e;cred=await fauth.signInWithEmailAndPassword(email,pass)}
+    const a={name,mobile,area:"",blocked:false,createdAt:Date.now()};
+    try{
+      await fdb.collection("agents").doc(cred.user.uid).set(a);
+    }catch(e){
+      if(created){try{await cred.user.delete()}catch(x){}}
+      await fauth.signOut();throw new Error("already");
+    }
+    return {...a,id:cred.user.uid};
+  },
+  async login(mobile,pass){
+    const cred=await fauth.signInWithEmailAndPassword(mobile+AG_DOMAIN,pass);
+    const d=await fdb.collection("agents").doc(cred.user.uid).get();
+    if(!d.exists){await fauth.signOut();throw new Error("Agent record nahi mila")}
+    const a={...d.data(),id:d.id};
+    if(a.blocked){await fauth.signOut();throw new Error("Aapka account band hai")}
+    return a;
+  }
+};
+/* 7 din ka, ek baar chalne wala invitation, ek hi mobile number ke liye */
+async function createInvite(mobile){
+  const code=[...crypto.getRandomValues(new Uint8Array(16))].map(x=>x.toString(16).padStart(2,"0")).join("");
+  await fdb.collection("invites").doc(code).set({mobile,usedBy:null,expiresAt:firebase.firestore.Timestamp.fromMillis(Date.now()+7*864e5)});
+  return code;
+}
+function showAgent(){
+  $("#g-login").classList.toggle("hide",!!AG);
+  $("#g-main").classList.toggle("hide",!AG);
+  if(AG)renderAgent();else renderAgentAuth();
+}
+function renderAgentAuth(){
+  if(Store.mode!=="firebase"){$("#g-login").innerHTML=`<h2>Agent Panel</h2><p class="sub">Agent Panel abhi band hai. Online database judne ke baad chalu hoga.</p>`;return}
+  const reg=gMode==="reg";
+  $("#g-login").innerHTML=`<h2>Agent Panel</h2><p class="sub">Property agents ke liye alag panel - register karein ya login karein.</p>
+  <div class="gtabs"><button data-g="login" class="${reg?"":"on"}">Login</button><button data-g="reg" class="${reg?"on":""}">Register</button></div>
+  <form class="fm" id="agForm">
+    ${reg?`<label>Aapka Naam</label><input id="g_name" required>`:""}
+    <label>Mobile Number</label><input id="g_mob" type="tel" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" required autocomplete="username" placeholder="10 digit number">
+    <label>Password${reg?" (kam se kam 6 akshar)":""}</label><input id="g_pass" type="password" required ${reg?'minlength="6"':""} autocomplete="${reg?"new-password":"current-password"}">
+    <button class="pbtn ${reg?"g":""}" type="submit">${reg?"Register Karein":"Login"}</button>
+  </form>`;
+  document.querySelectorAll("#g-login [data-g]").forEach(b=>b.onclick=()=>{gMode=b.dataset.g;renderAgentAuth()});
+  $("#agForm").onsubmit=async e=>{
+    e.preventDefault();
+    const mob=$("#g_mob").value.replace(/\D/g,"").slice(-10),pw=$("#g_pass").value;
+    agBusy=true;
+    try{
+      AG=reg?await Agents.register($("#g_name").value.trim(),mob,pw):await Agents.login(mob,pw);
+      isAdmin=false;
+      try{PROPS=await Store.list()}catch(x){}
+      showAgent();toast(reg?"Register ho gaye!":"Login ho gaya");
+    }catch(err){
+      const c=String(err.code||"")+" "+String(err.message||"");
+      toast(c.includes("already")?"Ye number pehle se registered hai":c.includes("weak")?"Password kam se kam 6 akshar ka rakhein":c.includes("band")?"Aapka account band hai":"Number ya password galat hai");
+    }finally{agBusy=false}
+  };
+}
+function renderAgent(){
+  const mine=PROPS.filter(p=>p.agentId===AG.id).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+  const rows=mine.map(p=>`<div class="ar"><div class="th">${p.photos&&p.photos[0]?`<img src="${p.photos[0]}">`:typeImg(p.type,false)}</div><div class="in"><h4>${esc(p.title)}</h4><div class="mt">${TYPES[p.type]?.n} • ${p.purpose==="rent"?"Rent":"Buy"} • ${esc(p.area)} ${esc(p.village||"")}</div><div class="mt">${esc(p.size||"")} • <b>${esc(p.price||"")}</b></div><span class="st ${p.status}">${p.status}</span><div class="acts" data-id="${esc(p.id)}"><button data-a="edit">✏ Edit</button><button data-a="del">🗑 Delete</button></div></div></div>`).join("");
+  $("#g-main").innerHTML=`<h2>Namaste, ${esc(AG.name)} 👋</h2><p class="sub">📞 ${esc(AG.mobile)} • 📍 ${esc(an(AG.area||""))}</p>
+  <div class="gstat"><div><b>${mine.length}</b>Meri Properties</div><div><b>${mine.filter(p=>p.status==="approved").length}</b>Website par Live</div></div>
+  <div class="atabs"><button id="gAdd" style="background:var(--green)">➕ Nayi Property</button><button id="gOut" style="background:#d92d3a">Logout</button></div>
+  <div id="g-list">${rows||`<div class="empty">Abhi koi property nahi. "Nayi Property" dabakar apni pehli property daalein.</div>`}</div>`;
+  $("#gAdd").onclick=()=>propForm(null,AG,renderAgent);
+  $("#gOut").onclick=async()=>{if(fauth)await fauth.signOut();AG=null;showAgent()};
+  document.querySelectorAll("#g-list .acts button").forEach(b=>b.onclick=async()=>{
+    const id=b.parentElement.dataset.id,p=PROPS.find(x=>x.id===id);
+    if(!p||p.agentId!==AG.id)return;
+    if(b.dataset.a==="edit")return propForm(p,AG,renderAgent);
+    if(!confirm("Pakka delete karein?"))return;
+    await Store.remove(id);PROPS=await Store.list();renderAgent();toast("Delete ho gaya");
+  });
+}
+async function renderAgentsAdmin(){
+  const list=(await Agents.list()).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+  $("#a-list").innerHTML=list.length?list.map(a=>{const n=PROPS.filter(p=>p.agentId===a.id).length;return `<div class="ar"><div class="in"><h4>🧑‍💼 ${esc(a.name)}</h4><div class="mt">📞 ${esc(a.mobile)} • 📍 ${esc(a.area||"-")}</div><div class="mt">Properties: <b>${n}</b></div><span class="st ${a.blocked?"rejected":"approved"}">${a.blocked?"blocked":"active"}</span><div class="acts" data-id="${esc(a.id)}"><button data-a="blk">${a.blocked?"✅ Unblock":"⛔ Block"}</button><button data-a="wa">💬 WhatsApp</button><button data-a="del">🗑 Delete</button></div></div></div>`}).join(""):`<div class="empty">Abhi koi agent register nahi hua.</div>`;
+  document.querySelectorAll("#a-list .acts button").forEach(b=>b.onclick=async()=>{
+    const a=list.find(x=>x.id===b.parentElement.dataset.id);if(!a)return;
+    if(b.dataset.a==="wa")return window.open(`https://wa.me/91${String(a.mobile).replace(/\D/g,"").slice(-10)}`,"_blank");
+    if(b.dataset.a==="del"){if(!confirm("Agent delete karein?"))return;await Agents.del(a.id)}
+    else{a.blocked=!a.blocked;await Agents.put(a)}
+    renderAgentsAdmin();toast("Ho gaya");
+  });
+}
+
+/* ============ AI assistant (rule based, offline) ============ */
+const CH={
+  type:{plot:["plot","प्लॉट","प्लाट"],house:["makaan","makan","ghar","house","villa","flat","bhk","मकान","घर","विला"],agri:["zameen","zamin","jamin","khet","krishi","agri","farm","land","bigha","bhoomi","bhumi","ज़मीन","जमीन","खेत","कृषि","भूमि","बीघा"],shop:["dukaan","dukan","shop","commercial","store","godown","दुकान"]},
+  rent:["kiraya","kiraye","rent","किराया","किराए","किराये"],
+  buy:["kharid","khareed","buy","purchase","for sale","खरीद"],
+  alias:{Uniara:["uniyara","uniara","उनियारा"],Aligarh:["aligarh","alighar","अलीगढ़","अलीगढ"],Tonk:["tonk","टोंक"],Jaipur:["jaipur","जयपुर"],"Sawai Madhopur":["sawai","madhopur","सवाई"],Karwar:["karwar","करवर"],Indergarh:["indergarh","इंदरगढ़","इंदरगढ"]}
+};
+const normD=s=>String(s).replace(/[०-९]/g,c=>"०१२३४५६७८९".indexOf(c));
+const UNIT_RE="(crore|cr|करोड़|करोड|lakhs?|lacs?|lac|लाख|hazaar|hazar|हजार|हज़ार|thousand|k)(?![a-z])";
+const unitMult=u=>{u=u.toLowerCase();if(/^(crore|cr|करोड़|करोड)$/.test(u))return 1e7;if(/^(lakhs?|lacs?|lac|लाख)$/.test(u))return 1e5;return 1e3};
+function amtFrom(s,needUnit){
+  s=normD(s).replace(/,/g,"");
+  let m=s.match(new RegExp("(\\d+(?:\\.\\d+)?)\\s*"+UNIT_RE,"i"));
+  if(m)return parseFloat(m[1])*unitMult(m[2]);
+  if(needUnit){m=s.match(/\d{5,}/);return m?parseInt(m[0],10):null}
+  m=s.match(/\d+(?:\.\d+)?/);return m?parseFloat(m[0]):null;
+}
+function findArea(x){return S.areas.find(a=>[a.toLowerCase(),...(CH.alias[a]||[])].some(w=>x.includes(w)))}
+function chatReply(text,rl){
+  const T=k=>TR[k][LI[rl]];
+  const x=normD(text).toLowerCase();
+  const has=l=>l.some(w=>x.includes(w));
+  const wa=(msg)=>({k:"wa",label:T("c_wabtn"),wa:msg});
+  if(/(bech|bikwa|\bsell\b|बेच)/.test(x))return {text:T("c_sell"),acts:[{k:"sell",label:TR.rg_sell[LI[rl]]}]};
+  if(/(agent|एजेंट|ejent)/.test(x))return {text:T("c_agent"),acts:[{k:"agent",label:TR.m_agent[LI[rl]]}]};
+  const ty=Object.keys(CH.type).find(k=>has(CH.type[k]));
+  const pu=has(CH.rent)?"rent":has(CH.buy)?"buy":null;
+  const ar=findArea(x);
+  const bud=amtFrom(x,true);
+  const wantsList=/(property|dikhao|dikha|show|chahiye|dhoond|find|batao|प्रॉपर्टी|दिखाओ|चाहिए|खोज|list)/.test(x);
+  const search=()=>{
+    const up=/(above|se zyada|se jyada|se upar|से ज्यादा|से ज़्यादा|ऊपर|से अधिक)/.test(x);
+    const rows=PROPS.filter(p=>p.status==="approved"&&(!ty||p.type===ty)&&(!pu||p.purpose===pu)&&(!ar||p.area===ar)&&(()=>{if(!bud)return true;const pv=amtFrom(p.price||"",false);return pv==null||(up?pv>=bud:pv<=bud)})()).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+    if(!rows.length)return {text:T("c_none"),acts:[wa("Mujhe property chahiye: "+text)]};
+    const acts=[];
+    if(rows.length>4)acts.push({k:"list",label:T("c_allbtn"),f:{t:ty||"all",a:ar||"all",p:pu||"all"}});
+    acts.push(wa("Mujhe property chahiye: "+text));
+    return {text:T("c_found").replace("{n}",rows.length),props:rows.slice(0,4),acts};
+  };
+  if(ty||pu||bud)return search();
+  if(/(call|phone|number|whatsapp|contact|sampark|संपर्क|नंबर|फोन|कॉल)/.test(x))return {text:T("c_contact").replace("{ph}",S.phone),acts:[wa()]};
+  if(!ar&&/(kahan|kahaan|address|location|office|map|कहाँ|कहां|पता|लोकेशन)/.test(x))return {text:T("c_loc").replace("{areas}",S.areas.map(an).join(", "))};
+  if(ar||wantsList)return search();
+  if(/^\s*(hi+|hello|hey|namaste|namaskar|ram ram|नमस्ते|नमस्कार)(?![a-z])/i.test(x))return {text:T("c_greet")};
+  if(/(thanks|thank|shukriya|dhanyavad|धन्यवाद|शुक्रिया)/.test(x))return {text:T("c_thx")};
+  return {text:T("c_fb"),acts:[wa(text)]};
+}
+function openChat(){
+  const m=modal(`<h3>🤖 ${t("ai_h")}</h3><div class="chat" id="chatBox"></div><div class="qchips" id="qch"></div><form class="chatin" id="chatForm"><input id="chatIn" autocomplete="off" placeholder="${esc(t("c_ph"))}"><button type="submit">${t("c_send")}</button></form>`);
+  const box=m.querySelector("#chatBox"),inp=m.querySelector("#chatIn");
+  const say=(who,html)=>{const d=document.createElement("div");d.className="msg "+who;d.innerHTML=html;box.appendChild(d);box.scrollTop=box.scrollHeight;return d};
+  const botSay=r=>{
+    const d=say("bot",esc(r.text));
+    (r.props||[]).forEach(p=>{const c=document.createElement("div");c.className="mini";c.innerHTML=`<b>${esc(p.title)}</b><em>${esc(p.price||t("d_ask"))}</em><br><span>📍 ${esc(p.village?p.village+", ":"")}${esc(an(p.area))} • ${p.purpose==="rent"?t("c_rent"):t("c_buy")}${p.size?" • "+esc(p.size):""}</span>`;c.onclick=()=>openDetail(p.id);d.appendChild(c)});
+    (r.acts||[]).forEach(a=>{const b=document.createElement("button");b.type="button";b.className="pbtn"+(a.k==="wa"?" g":"");b.style.cssText="margin-top:8px;padding:10px;font-size:15px";b.textContent=a.label;
+      b.onclick=()=>{
+        if(a.k==="wa")return window.open(waLink(a.wa),"_blank");
+        m.remove();
+        if(a.k==="list"){fType=a.f.t;fArea=a.f.a;fPur=a.f.p}
+        go(a.k==="agent"?"agent":a.k==="sell"?"sell":"list");
+      };d.appendChild(b)});
+    box.scrollTop=box.scrollHeight;
+  };
+  const send=txt=>{txt=String(txt).trim();if(!txt)return;say("me",esc(txt));inp.value="";const rl=(/[\u0900-\u097F]/.test(txt)&&lang==="hing")?"hi":lang;setTimeout(()=>botSay(chatReply(txt,rl)),300)};
+  m.querySelector("#chatForm").onsubmit=e=>{e.preventDefault();send(inp.value)};
+  botSay({text:t("c_greet")});
+  m.querySelector("#qch").innerHTML=t("c_chips").split("|").map(s=>`<button type="button">${esc(s)}</button>`).join("");
+  m.querySelectorAll("#qch button").forEach(b=>b.onclick=()=>send(b.textContent));
+}
+
+/* ============ routing ============ */
+function go(h){if(location.hash==="#"+h)route();else location.hash="#"+h}
+function setTab(p){purpose=p;document.querySelectorAll("#ptabs button").forEach(x=>x.classList.toggle("on",x.dataset.p===p))}
+function route(){
+  const h=(location.hash||"#home").slice(1);
+  ["home","list","sell","admin","agent"].forEach(v=>$("#v-"+v).classList.toggle("hide",v!==h));
+  $("#menu").classList.add("hide");
+  if(h==="home"&&purpose==="sell")setTab("buy");
+  window.scrollTo(0,0);
+  if(h==="list")renderList();
+  if(h==="admin")showAdmin();
+  if(h==="agent")showAgent();
+  if(!["home","list","sell","admin","agent"].includes(h))location.hash="#home";
+}
+window.addEventListener("hashchange",route);
+
+/* ============ boot ============ */
+async function boot(){
+  const ha=$("#heroArt");ha.innerHTML=`<img src="${PHOTO.hero}" alt="NK Properties">`;
+  ha.firstChild.onerror=()=>{ha.innerHTML=houseSVG()};
+  await Store.init();
+  S=await Store.settings();PROPS=await Store.list().catch(()=>[]);
+  try{localStorage.removeItem("nk_apass");localStorage.removeItem("nk_agents");sessionStorage.removeItem("nk_admin");sessionStorage.removeItem("nk_agent")}catch(e){}
+  if(Store.mode==="firebase"){fauth.onAuthStateChanged(async u=>{
+    if(agBusy)return; // register / login ke beech mein state na badlein
+    let admin=false,agent=null;
+    if(u&&u.email){
+      if(u.email.endsWith(AG_DOMAIN)){try{const d=await fdb.collection("agents").doc(u.uid).get();if(d.exists&&!d.data().blocked)agent={...d.data(),id:d.id}}catch(e){}}
+      else admin=await isAdminUser(u);
+    }
+    isAdmin=admin;AG=agent;
+    // login badalne par list dobara laao (admin ko pending bhi dikhni chahiye)
+    try{PROPS=await Store.list()}catch(e){}
+    const h=location.hash||"";if(h==="#admin")showAdmin();if(h==="#agent")showAgent();if(h==="#list")renderList();
+  })}
+  initSell();applyLang();
+  document.querySelectorAll(".langbar button").forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.setItem("nk_lang",lang)}catch(e){}applyLang()});
+  document.querySelectorAll("#ptabs button").forEach(b=>b.onclick=()=>{setTab(b.dataset.p);if(purpose==="sell")go("sell")});
+  document.querySelectorAll('#menu a[href="#list"]').forEach(a=>a.onclick=e=>{e.preventDefault();fType="all";fArea="all";fPur="all";go("list")});
+  $("#btnSearch").onclick=()=>{if(purpose==="sell")return go("sell");fType="all";fArea=$("#loc").value||"all";fPur=purpose;go("list")};
+  $("#viewAll").onclick=()=>{fType="all";fArea="all";fPur="all";go("list")};
+  document.querySelectorAll(".trust [data-go]").forEach(d=>d.onclick=()=>{fType="all";fArea="all";fPur="all";go("list")});
+  $("#waTrust").onclick=()=>window.open(waLink(),"_blank");
+  $("#aiBtn").onclick=openChat;
+  $("#mloc").onclick=()=>setTimeout(()=>$("#locSec").scrollIntoView({behavior:"smooth"}),60);
+  $("#burger").onclick=e=>{e.stopPropagation();$("#menu").classList.toggle("hide")};
+  document.addEventListener("click",e=>{if(!e.target.closest("#menu"))$("#menu").classList.add("hide")});
+  $("#regBtn").onclick=()=>modal(`<h3>${t("rg_h")}</h3><p style="margin:8px 0 4px;color:#6b7794">${t("rg_p")}</p><div class="row" style="flex-direction:column"><button class="pbtn" id="mSell" style="margin-top:6px">${t("rg_sell")}</button><button class="pbtn g" id="mAgent" style="margin-top:6px">${t("rg_agent")}</button><button class="pbtn y" id="mAdm" style="margin-top:6px">${t("rg_admin")}</button></div>`);
+  document.body.addEventListener("click",e=>{
+    if(e.target.id==="mSell"){document.querySelector(".mo")?.remove();go("sell")}
+    if(e.target.id==="mAdm"){document.querySelector(".mo")?.remove();go("admin")}
+    if(e.target.id==="mAgent"){document.querySelector(".mo")?.remove();go("agent")}
+  });
+  $("#loginForm").onsubmit=async e=>{e.preventDefault();
+    try{const ok=await adminLogin($("#a_phone").value,$("#a_pass").value);
+      if(!ok)return toast("Number ya password galat hai");
+      showAdmin();toast("Login ho gaya")}
+    catch(err){toast("Login fail: "+(err.code||err.message))}};
+  route();
+}
+boot();
+</script>
+</body>
+</html>
+
+
